@@ -1,92 +1,92 @@
 {
-  "updated_utc": "2026-12-04T20:39:40Z",
-  "updated_et_label": "Fri Dec 4, 2026, 3:39 PM ET",
-  "market_state": "REGULAR",
+  "updated_utc": "2026-12-07T14:27:32Z",
+  "updated_et_label": "Mon Dec 7, 2026, 9:27 AM ET",
+  "market_state": "PRE",
   "quotes": {
     "ADT": {
-      "price": 9.945,
+      "price": 9.93,
       "prev_close": 9.93,
-      "change_pct": 0.15105740181269456
+      "change_pct": 0.0
     },
     "BP": {
-      "price": 44.27,
+      "price": 44.23,
       "prev_close": 44.08,
-      "change_pct": 0.4310344827586317
+      "change_pct": 0.34029038112522364
     },
     "CHCO": {
-      "price": 134.66,
+      "price": 134.75,
       "prev_close": 134.98,
-      "change_pct": -0.23707215883834137
+      "change_pct": -0.17039561416505392
     },
     "DINO": {
-      "price": 90.92,
+      "price": 91.3,
       "prev_close": 91.39,
-      "change_pct": -0.5142794616478814
+      "change_pct": -0.09847904584747062
     },
     "EIG": {
-      "price": 44.305,
+      "price": 44.53,
       "prev_close": 44.1,
-      "change_pct": 0.4648526077097466
+      "change_pct": 0.975056689342403
     },
     "EIX": {
-      "price": 64.72,
+      "price": 64.37,
       "prev_close": 64.2,
-      "change_pct": 0.8099688473520187
+      "change_pct": 0.26479750778816463
     },
     "FAST": {
-      "price": 54.265,
+      "price": 54.33,
       "prev_close": 53.61,
-      "change_pct": 1.2217869800410393
+      "change_pct": 1.3430330162283135
     },
     "FBP": {
-      "price": 23.065,
+      "price": 23.13,
       "prev_close": 23.11,
-      "change_pct": -0.1947209000432633
+      "change_pct": 0.08654262224145207
     },
     "HRB": {
-      "price": 49.14,
+      "price": 49.08,
       "prev_close": 46.72,
-      "change_pct": 5.179794520547949
+      "change_pct": 5.051369863013697
     },
     "INFY": {
-      "price": 13.005,
+      "price": 12.95,
       "prev_close": 12.84,
-      "change_pct": 1.2850467289719698
+      "change_pct": 0.8566978193146373
     },
     "IPAR": {
-      "price": 142.06,
+      "price": 141.1,
       "prev_close": 141.61,
-      "change_pct": 0.3177741684909177
+      "change_pct": -0.36014405762306284
     },
     "NOG": {
-      "price": 22.12,
+      "price": 22.22,
       "prev_close": 22.26,
-      "change_pct": -0.6289308176100654
+      "change_pct": -0.17969451931717292
     },
     "NVO": {
-      "price": 41.258,
+      "price": 41.23,
       "prev_close": 41.58,
-      "change_pct": -0.7744107744107639
+      "change_pct": -0.8417508417508452
     },
     "NXST": {
-      "price": 209.31,
+      "price": 208.75,
       "prev_close": 212.6,
-      "change_pct": -1.5475070555032888
+      "change_pct": -1.8109125117591698
     },
     "OFG": {
-      "price": 45.49,
+      "price": 45.67,
       "prev_close": 45.5,
-      "change_pct": -0.021978021978017605
+      "change_pct": 0.37362637362637735
     },
     "REPYY": {
       "price": 31.33,
-      "prev_close": 31.44,
-      "change_pct": -0.34987277353690516
+      "prev_close": 31.46,
+      "change_pct": -0.41322314049587583
     },
     "RITM": {
-      "price": 8.39,
+      "price": 8.41,
       "prev_close": 8.41,
-      "change_pct": -0.2378121284185443
+      "change_pct": 0.0
     },
     "SNSXX": {
       "price": 1.0,
@@ -94,159 +94,159 @@
       "change_pct": 0.0
     },
     "TM": {
-      "price": 216.925,
+      "price": 217.22,
       "prev_close": 212.1,
-      "change_pct": 2.274870344177283
+      "change_pct": 2.4139556812824163
     },
     "VZ": {
-      "price": 48.565,
+      "price": 48.45,
       "prev_close": 47.43,
-      "change_pct": 2.3930002108370187
+      "change_pct": 2.150537634408609
     },
     "YUMC": {
-      "price": 52.83,
+      "price": 52.74,
       "prev_close": 50.71,
-      "change_pct": 4.180634983238015
+      "change_pct": 4.003155196213767
     },
     "ABBV": {
-      "price": 289.27,
+      "price": 289.55,
       "prev_close": 285.6,
-      "change_pct": 1.2850140056022263
+      "change_pct": 1.3830532212885114
     },
     "AMGN": {
-      "price": 485.87,
+      "price": 485.35,
       "prev_close": 477.52,
-      "change_pct": 1.7486178589378503
+      "change_pct": 1.6397218964650782
     },
     "CSCO": {
-      "price": 109.07,
+      "price": 109.46,
       "prev_close": 109.06,
-      "change_pct": 0.009169264624968738
+      "change_pct": 0.3667705849990753
     },
     "EXPE": {
-      "price": 258.185,
+      "price": 258.23,
       "prev_close": 252.96,
-      "change_pct": 2.0655439595192893
+      "change_pct": 2.0833333333333375
     },
     "HAS": {
-      "price": 112.13,
+      "price": 112.62,
       "prev_close": 111.86,
-      "change_pct": 0.24137314500267837
+      "change_pct": 0.6794207044519982
     },
     "HD": {
-      "price": 357.37,
+      "price": 356.79,
       "prev_close": 354.87,
-      "change_pct": 0.7044833319243666
+      "change_pct": 0.5410431989179181
     },
     "JNJ": {
-      "price": 268.4,
+      "price": 268.29,
       "prev_close": 264.38,
-      "change_pct": 1.5205386186549594
+      "change_pct": 1.4789318405325762
     },
     "KO": {
-      "price": 95.54,
+      "price": 95.72,
       "prev_close": 94.85,
-      "change_pct": 0.7274644175013305
+      "change_pct": 0.9172377438060143
     },
     "LLY": {
-      "price": 1423.17,
+      "price": 1424.07,
       "prev_close": 1390.95,
-      "change_pct": 2.3164024587512153
+      "change_pct": 2.381106438045932
     },
     "MCD": {
-      "price": 285.165,
+      "price": 284.64,
       "prev_close": 281.0,
-      "change_pct": 1.4822064056939575
+      "change_pct": 1.2953736654804222
     },
     "MO": {
-      "price": 79.24,
+      "price": 79.28,
       "prev_close": 77.13,
-      "change_pct": 2.7356411253727466
+      "change_pct": 2.7875016206404846
     },
     "MPC": {
-      "price": 374.77,
+      "price": 376.21,
       "prev_close": 375.78,
-      "change_pct": -0.26877428282505483
+      "change_pct": 0.11442865506413509
     },
     "MU": {
-      "price": 730.745,
+      "price": 727.08,
       "prev_close": 761.1,
-      "change_pct": -3.988306398633559
+      "change_pct": -4.469846275128102
     },
     "NVDA": {
-      "price": 137.74,
+      "price": 138.81,
       "prev_close": 150.57,
-      "change_pct": -8.520953709238217
+      "change_pct": -7.810320781032072
     },
     "PM": {
-      "price": 190.625,
+      "price": 190.62,
       "prev_close": 188.05,
-      "change_pct": 1.369316671098106
+      "change_pct": 1.3666578037755879
     },
     "SNDK": {
-      "price": 102.01,
+      "price": 102.46,
       "prev_close": 101.12,
-      "change_pct": 0.8801424050632917
+      "change_pct": 1.3251582278480905
     },
     "STX": {
-      "price": 544.275,
+      "price": 543.12,
       "prev_close": 581.69,
-      "change_pct": -6.432120201481902
+      "change_pct": -6.630679571593125
     },
     "TPR": {
-      "price": 128.145,
+      "price": 128.29,
       "prev_close": 131.477,
-      "change_pct": -2.5342835629045335
+      "change_pct": -2.423998113738534
     },
     "TXN": {
-      "price": 283.04,
+      "price": 282.19,
       "prev_close": 294.63,
-      "change_pct": -3.933747412008273
+      "change_pct": -4.222244849472219
     },
     "VLO": {
-      "price": 355.86,
+      "price": 356.38,
       "prev_close": 356.86,
-      "change_pct": -0.2802219357731323
+      "change_pct": -0.1345065291711086
     },
     "APAM": {
-      "price": 36.53,
+      "price": 36.37,
       "prev_close": 36.07,
-      "change_pct": 1.2752980316052145
+      "change_pct": 0.8317161075686088
     },
     "BBWI": {
-      "price": 17.855,
+      "price": 18.08,
       "prev_close": 17.87,
-      "change_pct": -0.08393956351427291
+      "change_pct": 1.175153889199761
     },
     "BBY": {
-      "price": 106.205,
+      "price": 105.61,
       "prev_close": 104.43,
-      "change_pct": 1.6997031504356903
+      "change_pct": 1.1299435028248517
     },
     "BMY": {
-      "price": 64.525,
+      "price": 64.88,
       "prev_close": 63.13,
-      "change_pct": 2.2097259623000207
+      "change_pct": 2.7720576587992913
     },
     "BX": {
-      "price": 121.73,
+      "price": 121.88,
       "prev_close": 124.05,
-      "change_pct": -1.87021362353889
+      "change_pct": -1.7492946392583648
     },
     "CL": {
-      "price": 99.0,
+      "price": 99.08,
       "prev_close": 98.46,
-      "change_pct": 0.5484460694698419
+      "change_pct": 0.6296973390209268
     },
     "CMCSA": {
-      "price": 24.55,
+      "price": 24.45,
       "prev_close": 24.91,
-      "change_pct": -1.4452027298273762
+      "change_pct": -1.8466479325572094
     },
     "DRI": {
-      "price": 243.84,
+      "price": 243.13,
       "prev_close": 243.98,
-      "change_pct": -0.057381752602666765
+      "change_pct": -0.3483892122305084
     },
     "GSK": {
       "price": 51.88,
@@ -254,124 +254,124 @@
       "change_pct": 1.03213242453749
     },
     "HPQ": {
-      "price": 31.74,
+      "price": 31.5,
       "prev_close": 31.54,
-      "change_pct": 0.6341154090044366
+      "change_pct": -0.12682308180088506
     },
     "IBM": {
-      "price": 270.385,
+      "price": 270.61,
       "prev_close": 274.67,
-      "change_pct": -1.5600538828412367
+      "change_pct": -1.4781374012451312
     },
     "ITW": {
-      "price": 288.305,
+      "price": 288.23,
       "prev_close": 285.65,
-      "change_pct": 0.9294591283038788
+      "change_pct": 0.9032032207246774
     },
     "KMB": {
-      "price": 109.96,
+      "price": 109.77,
       "prev_close": 108.28,
-      "change_pct": 1.5515330624307284
+      "change_pct": 1.3760620613224925
     },
     "LMT": {
-      "price": 625.31,
+      "price": 627.11,
       "prev_close": 618.28,
-      "change_pct": 1.1370252959823985
+      "change_pct": 1.4281555282396392
     },
     "MDT": {
-      "price": 94.36,
+      "price": 94.06,
       "prev_close": 92.97,
-      "change_pct": 1.4951059481553195
+      "change_pct": 1.1724212111433832
     },
     "PAYX": {
-      "price": 116.24,
+      "price": 116.29,
       "prev_close": 115.3,
-      "change_pct": 0.8152645273200327
+      "change_pct": 0.8586296617519593
     },
     "PEP": {
-      "price": 138.18,
+      "price": 138.17,
       "prev_close": 138.03,
-      "change_pct": 0.10867202782004323
+      "change_pct": 0.10142722596535997
     },
     "PG": {
-      "price": 176.2,
+      "price": 175.88,
       "prev_close": 175.15,
-      "change_pct": 0.599486154724512
+      "change_pct": 0.4167856123322808
     },
     "SBUX": {
-      "price": 110.19,
+      "price": 109.37,
       "prev_close": 109.4,
-      "change_pct": 0.722120658135276
+      "change_pct": -0.027422303473492813
     },
     "SCCO": {
-      "price": 152.495,
+      "price": 152.71,
       "prev_close": 152.32,
-      "change_pct": 0.1148897058823604
+      "change_pct": 0.25603991596639625
     },
     "SMG": {
-      "price": 59.89,
+      "price": 59.94,
       "prev_close": 59.5,
-      "change_pct": 0.6554621848739505
+      "change_pct": 0.7394957983193239
     },
     "TRGP": {
-      "price": 311.315,
+      "price": 312.09,
       "prev_close": 303.1,
-      "change_pct": 2.71032662487627
+      "change_pct": 2.9660178159023265
     },
     "TROW": {
-      "price": 104.44,
+      "price": 104.38,
       "prev_close": 104.54,
-      "change_pct": -0.0956571647216458
+      "change_pct": -0.15305146355463056
     },
     "UNP": {
-      "price": 303.5,
+      "price": 302.24,
       "prev_close": 300.54,
-      "change_pct": 0.9848938577227588
+      "change_pct": 0.5656484993678008
     },
     "ADPT": {
-      "price": 30.89,
+      "price": 31.01,
       "prev_close": 31.16,
-      "change_pct": -0.8664955070603324
+      "change_pct": -0.481386392811292
     },
     "AMC": {
-      "price": 3.249,
+      "price": 3.29,
       "prev_close": 3.06,
-      "change_pct": 6.176470588235296
+      "change_pct": 7.516339869281046
     },
     "ATRC": {
-      "price": 65.9,
+      "price": 66.02,
       "prev_close": 53.29,
-      "change_pct": 23.662976168136623
+      "change_pct": 23.888159129292543
     },
     "BB": {
-      "price": 10.795,
+      "price": 10.72,
       "prev_close": 10.83,
-      "change_pct": -0.3231763619575267
+      "change_pct": -1.0156971375807888
     },
     "CAKE": {
-      "price": 108.51,
+      "price": 108.53,
       "prev_close": 106.89,
-      "change_pct": 1.515576761156333
+      "change_pct": 1.5342875853681361
     },
     "CBRL": {
-      "price": 75.24,
+      "price": 75.03,
       "prev_close": 72.26,
-      "change_pct": 4.123996678660379
+      "change_pct": 3.8333794630500915
     },
     "CDNA": {
-      "price": 83.305,
+      "price": 83.24,
       "prev_close": 84.71,
-      "change_pct": -1.6585999291700946
+      "change_pct": -1.7353323102349179
     },
     "CRCT": {
-      "price": 9.475,
+      "price": 9.32,
       "prev_close": 9.2,
-      "change_pct": 2.989130434782613
+      "change_pct": 1.3043478260869674
     },
     "CVI": {
-      "price": 31.24,
+      "price": 31.57,
       "prev_close": 31.78,
-      "change_pct": -1.6991818753933376
+      "change_pct": -0.6607929515418528
     },
     "DK": {
       "price": 56.38,
@@ -379,49 +379,49 @@
       "change_pct": 0.6246653578440147
     },
     "ECPG": {
-      "price": 101.6,
+      "price": 102.49,
       "prev_close": 100.56,
-      "change_pct": 1.0342084327764438
+      "change_pct": 1.9192521877486004
     },
     "FTK": {
-      "price": 27.19,
+      "price": 27.15,
       "prev_close": 27.04,
-      "change_pct": 0.5547337278106588
+      "change_pct": 0.40680473372780857
     },
     "GCT": {
-      "price": 71.265,
+      "price": 71.71,
       "prev_close": 69.92,
-      "change_pct": 1.923627002288328
+      "change_pct": 2.5600686498855723
     },
     "GKOS": {
-      "price": 265.74,
+      "price": 266.37,
       "prev_close": 263.79,
-      "change_pct": 0.7392243830319529
+      "change_pct": 0.9780507221653526
     },
     "GRAL": {
-      "price": 107.65,
+      "price": 108.08,
       "prev_close": 107.79,
-      "change_pct": -0.12988217830967674
+      "change_pct": 0.26904165507003625
     },
     "HALO": {
-      "price": 98.365,
+      "price": 99.06,
       "prev_close": 97.13,
-      "change_pct": 1.2714918150931735
+      "change_pct": 1.9870276948419714
     },
     "HPE": {
-      "price": 46.07,
+      "price": 46.22,
       "prev_close": 48.01,
-      "change_pct": -4.040824828160796
+      "change_pct": -3.728389918766922
     },
     "IOVA": {
-      "price": 7.165,
+      "price": 7.16,
       "prev_close": 7.19,
-      "change_pct": -0.34770514603616626
+      "change_pct": -0.4172461752433971
     },
     "KNSA": {
-      "price": 109.345,
+      "price": 108.905,
       "prev_close": 105.1,
-      "change_pct": 4.03901046622265
+      "change_pct": 3.6203615604186554
     },
     "LIND": {
       "price": 40.43,
@@ -429,99 +429,99 @@
       "change_pct": 0.04949269982678329
     },
     "MCS": {
-      "price": 26.515,
+      "price": 26.48,
       "prev_close": 26.1,
-      "change_pct": 1.5900383141762418
+      "change_pct": 1.4559386973180037
     },
     "MRNA": {
-      "price": 257.19,
+      "price": 253.34,
       "prev_close": 245.96,
-      "change_pct": 4.565783054155143
+      "change_pct": 3.0004878842088125
     },
     "MXL": {
-      "price": 46.63,
+      "price": 46.4,
       "prev_close": 51.27,
-      "change_pct": -9.050126779793253
+      "change_pct": -9.498732202067494
     },
     "OSCR": {
-      "price": 25.365,
+      "price": 25.69,
       "prev_close": 25.64,
-      "change_pct": -1.072542901716077
+      "change_pct": 0.19500780031201523
     },
     "P": {
-      "price": 112.61,
+      "price": 112.41,
       "prev_close": 119.32,
-      "change_pct": -5.623533355682194
+      "change_pct": -5.791149849145153
     },
     "PAYC": {
-      "price": 256.385,
+      "price": 256.66,
       "prev_close": 248.94,
-      "change_pct": 2.990680485257489
+      "change_pct": 3.101148871213958
     },
     "PBF": {
-      "price": 61.84,
+      "price": 61.94,
       "prev_close": 61.21,
-      "change_pct": 1.029243587649081
+      "change_pct": 1.1926155856886078
     },
     "PENG": {
-      "price": 43.72,
+      "price": 43.8,
       "prev_close": 46.39,
-      "change_pct": -5.755550765251136
+      "change_pct": -5.583099805992678
     },
     "PRCH": {
-      "price": 21.495,
+      "price": 21.7,
       "prev_close": 21.8,
-      "change_pct": -1.399082568807338
+      "change_pct": -0.45871559633028175
     },
     "PSX": {
-      "price": 250.73,
+      "price": 251.83,
       "prev_close": 251.23,
-      "change_pct": -0.19902081757751863
+      "change_pct": 0.2388249810930314
     },
     "QMCO": {
-      "price": 13.82,
+      "price": 13.8,
       "prev_close": 13.96,
-      "change_pct": -1.002865329512898
+      "change_pct": -1.1461318051575942
     },
     "SDGR": {
-      "price": 25.24,
+      "price": 25.47,
       "prev_close": 25.5,
-      "change_pct": -1.019607843137261
+      "change_pct": -0.11764705882353386
     },
     "TENB": {
-      "price": 56.16,
+      "price": 56.11,
       "prev_close": 55.97,
-      "change_pct": 0.33946757191352106
+      "change_pct": 0.2501340003573353
     },
     "TXG": {
-      "price": 60.15,
+      "price": 60.79,
       "prev_close": 59.69,
-      "change_pct": 0.7706483498073393
+      "change_pct": 1.8428547495392886
     },
     "U": {
-      "price": 49.91,
+      "price": 50.02,
       "prev_close": 50.52,
-      "change_pct": -1.2074425969913034
+      "change_pct": -0.9897070467141725
     },
     "VSTS": {
-      "price": 16.365,
+      "price": 16.53,
       "prev_close": 16.11,
-      "change_pct": 1.5828677839850962
+      "change_pct": 2.6070763500931204
     },
     "VSXY": {
-      "price": 75.77,
+      "price": 75.92,
       "prev_close": 69.26,
-      "change_pct": 9.399364712676855
+      "change_pct": 9.61593993647126
     },
     "BSCX": {
-      "price": 20.241,
+      "price": 20.235,
       "prev_close": 20.185,
-      "change_pct": 0.2774337379242058
+      "change_pct": 0.24770869457518313
     },
     "IGLB": {
-      "price": 46.395,
+      "price": 46.39,
       "prev_close": 46.22,
-      "change_pct": 0.3786239723063701
+      "change_pct": 0.3678061445261829
     },
     "SCHP": {
       "price": 25.15,
@@ -529,74 +529,74 @@
       "change_pct": 0.27910685805422764
     },
     "BLV": {
-      "price": 64.305,
+      "price": 64.29,
       "prev_close": 63.92,
-      "change_pct": 0.6023153942428114
+      "change_pct": 0.5788485607008832
     },
     "ISMD": {
-      "price": 45.8599,
+      "price": 45.9,
       "prev_close": 46.0224,
-      "change_pct": -0.35308893060769175
+      "change_pct": -0.26595744680850836
     },
     "ERTH": {
-      "price": 38.37,
+      "price": 38.3125,
       "prev_close": 38.9026,
-      "change_pct": -1.3690601656444612
+      "change_pct": -1.5168651966706586
     },
     "CGW": {
-      "price": 66.382,
+      "price": 66.401,
       "prev_close": 66.35,
-      "change_pct": 0.04822908816881792
+      "change_pct": 0.0768651092690308
     },
     "PBW": {
-      "price": 23.115,
+      "price": 23.11,
       "prev_close": 24.18,
-      "change_pct": -4.4044665012407
+      "change_pct": -4.425144747725394
     },
     "ESML": {
-      "price": 53.54,
+      "price": 53.56,
       "prev_close": 53.7,
-      "change_pct": -0.2979515828677909
+      "change_pct": -0.260707635009312
     },
     "CRBN": {
-      "price": 243.295,
+      "price": 243.55,
       "prev_close": 247.12,
-      "change_pct": -1.5478310132729107
+      "change_pct": -1.4446422790547075
     },
     "CORP": {
-      "price": 92.555,
+      "price": 92.51,
       "prev_close": 92.2708,
-      "change_pct": 0.3080064332378311
+      "change_pct": 0.2592369416977104
     },
     "GOOG": {
-      "price": 280.88,
+      "price": 281.75,
       "prev_close": 287.74,
-      "change_pct": -2.384096754014045
+      "change_pct": -2.0817404601376275
     },
     "AMZN": {
-      "price": 254.09,
+      "price": 254.52,
       "prev_close": 258.78,
-      "change_pct": -1.8123502589071683
+      "change_pct": -1.6461859494551214
     },
     "AAPL": {
-      "price": 345.02,
+      "price": 345.87,
       "prev_close": 346.85,
-      "change_pct": -0.5276055931959177
+      "change_pct": -0.2825428859737691
     },
     "META": {
-      "price": 625.54,
+      "price": 625.7,
       "prev_close": 627.51,
-      "change_pct": -0.31393922009211445
+      "change_pct": -0.2884416184602549
     },
     "NFLX": {
-      "price": 58.18,
+      "price": 57.98,
       "prev_close": 59.78,
-      "change_pct": -2.6764804282368706
+      "change_pct": -3.0110404817664844
     },
     "TSLA": {
-      "price": 410.34,
+      "price": 410.65,
       "prev_close": 424.76,
-      "change_pct": -3.394858272907057
+      "change_pct": -3.321875882851496
     },
     "BKAG": {
       "price": 40.4,
@@ -604,44 +604,44 @@
       "change_pct": 0.3228209585299117
     },
     "BSCZ": {
-      "price": 19.512,
+      "price": 19.505,
       "prev_close": 19.46,
-      "change_pct": 0.26721479958889827
+      "change_pct": 0.23124357656730807
     },
     "SCHQ": {
-      "price": 29.335,
+      "price": 29.34,
       "prev_close": 29.11,
-      "change_pct": 0.7729302645139177
+      "change_pct": 0.7901064926142234
     },
     "SPHY": {
-      "price": 22.235,
+      "price": 22.24,
       "prev_close": 22.23,
-      "change_pct": 0.022492127755281175
+      "change_pct": 0.04498425551056235
     },
     "GLTR": {
-      "price": 159.575,
+      "price": 159.59,
       "prev_close": 157.89,
-      "change_pct": 1.067198682627147
+      "change_pct": 1.0766989676357066
     },
     "BKLC": {
-      "price": 46.52,
+      "price": 46.54,
       "prev_close": 47.27,
-      "change_pct": -1.5866299978844933
+      "change_pct": -1.5443198646075817
     },
     "FESM": {
-      "price": 45.005,
+      "price": 45.01,
       "prev_close": 45.0,
-      "change_pct": 0.011111111111116796
+      "change_pct": 0.0222222222222178
     },
     "SCHY": {
-      "price": 32.935,
+      "price": 32.92,
       "prev_close": 32.73,
-      "change_pct": 0.6263366941643917
+      "change_pct": 0.5805071799572405
     },
     "XLP": {
-      "price": 92.64,
+      "price": 92.62,
       "prev_close": 91.7,
-      "change_pct": 1.0250817884405645
+      "change_pct": 1.0032715376226844
     }
   }
 }
