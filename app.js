@@ -1,9 +1,9 @@
-const MAG7_SLUG = "9-mag-7";
 const INDEXES = [
   { symbol: "^GSPC", name: "S&P 500" },
   { symbol: "^IXIC", name: "Nasdaq" },
   { symbol: "^DJI", name: "Dow" }
 ];
+const MAG7_BENCH = ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA"];
 const PRICE_RELOAD_MS = 5 * 60 * 1000;
 
 let MODELS = null;
@@ -32,15 +32,8 @@ function weightPct(w) {
   return (w * 100).toFixed(1) + "%";
 }
 function cls(n) { return n > 0 ? "up" : n < 0 ? "down" : ""; }
-function includeMag7() {
-  try { return localStorage.getItem("includeMag7") !== "no"; } catch (e) { return true; }
-}
-function setIncludeMag7(on) {
-  try { localStorage.setItem("includeMag7", on ? "yes" : "no"); } catch (e) {}
-}
 function visibleModels() {
-  const list = (MODELS && MODELS.models) || [];
-  return list.filter(p => includeMag7() || p.slug !== MAG7_SLUG);
+  return (MODELS && MODELS.models) || [];
 }
 function quotes() {
   return (PRICES && PRICES.quotes) || {};
@@ -60,11 +53,6 @@ function modelDayPct(model, q) {
     sum += (h.weight || 0) * (chg == null ? 0 : chg);
   }
   return sum;
-}
-function combinedDayPct(list, q) {
-  const shareSum = list.reduce((s, p) => s + (p.model_share || 0), 0);
-  if (!shareSum) return 0;
-  return list.reduce((s, p) => s + ((p.model_share || 0) / shareSum) * modelDayPct(p, q), 0);
 }
 function el(html) {
   const d = document.createElement("div");
@@ -151,21 +139,13 @@ function viewHome() {
   const wrap = document.createElement("div");
   const list = visibleModels();
   const q = quotes();
-  const combined = combinedDayPct(list, q);
   wrap.appendChild(header("Daily returns", { action: { href: "/returns", label: "Returns" } }));
   const main = el("<main></main>");
   main.innerHTML = `
     <p class="asof">${esc(pricesAsOfLine())}</p>
-    <section class="hero">
-      <div class="label">Today${includeMag7() ? "" : " · without Mag 7"}</div>
-      <div class="pct ${cls(combined)}">${pct(combined, true)}</div>
-    </section>
     <div class="list" id="models"></div>
     <div class="section index-head">Market indexes</div>
     <div class="list" id="indexes"></div>
-    <label class="toggle"><span>Include 9 Mag 7</span>
-      <input type="checkbox" id="mag" ${includeMag7() ? "checked" : ""}>
-    </label>
     <p class="note">Tap a model to see holdings. Open Returns for historical figures. ${esc(holdingsFootnote())}</p>
   `;
   const box = main.querySelector("#models");
@@ -195,10 +175,19 @@ function viewHome() {
       </div>
     </div>`));
   }
-  main.querySelector("#mag").addEventListener("change", (e) => {
-    setIncludeMag7(e.target.checked);
-    render();
-  });
+  {
+    const chs = MAG7_BENCH.map(s => q[s] && q[s].change_pct).filter(v => v != null && !Number.isNaN(v));
+    const avg = chs.length === MAG7_BENCH.length ? chs.reduce((a, b) => a + b, 0) / chs.length : null;
+    ibox.appendChild(el(`<div class="row index-row">
+      <div class="meta">
+        <div class="name">Mag 7 (equal weight)</div>
+        <div class="sub">Average of ${MAG7_BENCH.join(", ")}</div>
+      </div>
+      <div class="chg">
+        <div class="p ${cls(avg)}">${pct(avg, true)}</div>
+      </div>
+    </div>`));
+  }
   wrap.appendChild(main);
   return wrap;
 }

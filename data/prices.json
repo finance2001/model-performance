@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-08T21:32:14Z",
-  "updated_et_label": "Tue Dec 8, 2026, 4:32 PM ET",
+  "updated_utc": "2026-12-08T21:33:43Z",
+  "updated_et_label": "Tue Dec 8, 2026, 4:33 PM ET",
   "market_state": "POST",
   "quotes": {
     "ADT": {
@@ -662,6 +662,16 @@
       "price": 50738.8,
       "prev_close": 50420.61,
       "change_pct": 0.6310713019933759
+    },
+    "MSFT": {
+      "price": 476.88,
+      "prev_close": 458.57,
+      "change_pct": 3.9928473297424603
+    },
+    "GOOGL": {
+      "price": 284.55,
+      "prev_close": 287.75,
+      "change_pct": -1.112076455256295
     }
   }
 }

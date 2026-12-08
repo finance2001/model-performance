@@ -28,6 +28,8 @@ UA = (
 BATCH_SIZE = 20
 # Market index benchmarks shown at the bottom of the daily list.
 INDEX_SYMBOLS = ["^GSPC", "^IXIC", "^DJI"]
+# Magnificent 7 stocks for the equal-weight Mag 7 benchmark row.
+MAG7_SYMBOLS = ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA"]
 TIMEOUT = 20
 RETRIES = 3
 
@@ -173,7 +175,7 @@ def main() -> int:
         return 1
 
     symbols = symbols_from_models(models)
-    symbols += [s for s in INDEX_SYMBOLS if s not in symbols]
+    symbols += [s for s in INDEX_SYMBOLS + MAG7_SYMBOLS if s not in symbols]
     previous = (load_json(PRICES_PATH) or {}).get("quotes") or {}
     quotes: dict[str, dict] = {}
     market_state = None

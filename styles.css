@@ -69,11 +69,6 @@ main { padding: 8px 16px 32px; max-width: 560px; margin: 0 auto; }
 .row .chg .d { font-size: 13px; font-weight: 500; margin-top: 1px; color: var(--muted); }
 .chev { color: #b0ada6; font-size: 18px; margin-left: 2px; }
 .section { font-size: 13px; font-weight: 650; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin: 22px 6px 8px; }
-.toggle {
-  display: flex; align-items: center; justify-content: space-between;
-  margin: 16px 4px 0; color: var(--muted); font-size: 15px;
-}
-.toggle input { width: 44px; height: 26px; accent-color: var(--navy); }
 .note { color: var(--muted); font-size: 13px; margin: 16px 6px 0; line-height: 1.45; }
 table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 16px; overflow: hidden; font-size: 15px; }
 th { text-align: left; font-size: 11px; font-weight: 650; color: var(--muted); letter-spacing: .05em; text-transform: uppercase; padding: 10px 8px; border-bottom: 1px solid var(--line); }
