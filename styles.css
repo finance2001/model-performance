@@ -86,3 +86,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .empty { color: var(--muted); padding: 24px 8px; }
 .loading, .error { color: var(--muted); padding: 32px 20px; text-align: center; }
 .error { color: var(--down); }
+.index-head { margin-top: 18px; }
+.row.index-row { cursor: default; padding-right: 34px; }
+.row.index-row:active { background: none; }

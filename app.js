@@ -1,4 +1,9 @@
 const MAG7_SLUG = "9-mag-7";
+const INDEXES = [
+  { symbol: "^GSPC", name: "S&P 500" },
+  { symbol: "^IXIC", name: "Nasdaq" },
+  { symbol: "^DJI", name: "Dow" }
+];
 const PRICE_RELOAD_MS = 5 * 60 * 1000;
 
 let MODELS = null;
@@ -156,6 +161,8 @@ function viewHome() {
       <div class="pct ${cls(combined)}">${pct(combined, true)}</div>
     </section>
     <div class="list" id="models"></div>
+    <div class="section index-head">Market indexes</div>
+    <div class="list" id="indexes"></div>
     <label class="toggle"><span>Include 9 Mag 7</span>
       <input type="checkbox" id="mag" ${includeMag7() ? "checked" : ""}>
     </label>
@@ -173,6 +180,20 @@ function viewHome() {
       </div>
       <span class="chev">›</span>
     </button>`));
+  }
+  const ibox = main.querySelector("#indexes");
+  for (const ix of INDEXES) {
+    const row = q[ix.symbol];
+    const chg = row && row.change_pct != null && !Number.isNaN(row.change_pct) ? row.change_pct : null;
+    ibox.appendChild(el(`<div class="row index-row">
+      <div class="meta">
+        <div class="name">${esc(ix.name)}</div>
+        <div class="sub">${row && row.price != null ? priceFmt(row.price) : "—"}</div>
+      </div>
+      <div class="chg">
+        <div class="p ${cls(chg)}">${pct(chg, true)}</div>
+      </div>
+    </div>`));
   }
   main.querySelector("#mag").addEventListener("change", (e) => {
     setIncludeMag7(e.target.checked);

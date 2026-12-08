@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-08T21:27:57Z",
-  "updated_et_label": "Tue Dec 8, 2026, 4:27 PM ET",
+  "updated_utc": "2026-12-08T21:32:14Z",
+  "updated_et_label": "Tue Dec 8, 2026, 4:32 PM ET",
   "market_state": "POST",
   "quotes": {
     "ADT": {
@@ -647,6 +647,21 @@
       "price": 91.98,
       "prev_close": 92.45,
       "change_pct": -0.5083829096809074
+    },
+    "^GSPC": {
+      "price": 7257.08,
+      "prev_close": 7222.54,
+      "change_pct": 0.4782251119412279
+    },
+    "^IXIC": {
+      "price": 24026.105,
+      "prev_close": 23826.035,
+      "change_pct": 0.8397116851377064
+    },
+    "^DJI": {
+      "price": 50738.8,
+      "prev_close": 50420.61,
+      "change_pct": 0.6310713019933759
     }
   }
 }
