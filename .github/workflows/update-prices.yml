@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -36,5 +40,6 @@ jobs:
             echo "No price changes to commit."
           else
             git commit -m "Update delayed market prices"
-            git push
+            git pull --rebase
+          git push
           fi
