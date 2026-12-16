@@ -86,15 +86,18 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .row.index-row:active { background: none; }
 
 .sb-card { background: var(--card); border-radius: 20px; padding: 16px 18px 18px; }
-.sb-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-.sb-chip { font-size: 13px; font-weight: 600; padding: 6px 11px; border-radius: 999px; background: #f1eee7; color: var(--muted); }
-.sb-chip.on { background: var(--navy); color: #fff; }
+.sb-head { margin-top: 4px; }
 .sb-wrap { display: flex; gap: 8px; justify-content: center; align-items: flex-start; }
-.sb-side { display: grid; grid-template-rows: repeat(3, 64px); gap: 0; font-size: 13px; color: var(--muted); font-weight: 600; text-align: right; }
+.sb-side { display: grid; grid-template-rows: repeat(3, 66px); font-size: 13px; color: var(--muted); font-weight: 600; text-align: right; }
 .sb-side span { display: flex; align-items: center; justify-content: flex-end; }
-.sb-grid { display: grid; grid-template-columns: repeat(3, 64px); grid-template-rows: repeat(3, 64px); border: 1px solid #9a968d; }
-.sb-cell { border: 1px solid #9a968d; background: #fff; margin: -0.5px; }
-.sb-cell.on { background: #3a3a37; }
-.sb-top { display: grid; grid-template-columns: repeat(3, 64px); font-size: 13px; color: var(--muted); font-weight: 600; text-align: center; margin-top: 6px; }
-.sb-result { text-align: center; font-weight: 650; font-size: 17px; margin-top: 14px; }
-.sb-src { text-align: center; color: var(--muted); font-size: 12px; margin-top: 4px; line-height: 1.4; }
+.sb-grid { display: grid; grid-template-columns: repeat(3, 88px); grid-template-rows: repeat(3, 66px); border: 1px solid #9a968d; }
+.sb-cell { border: 1px solid #9a968d; background: #fff; margin: -0.5px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.sb-pct { font-size: 16px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.sb-pct.none { color: var(--muted); font-weight: 500; }
+.sb-etf { font-size: 10px; color: var(--muted); margin-top: 2px; letter-spacing: .04em; }
+.sb-top { display: grid; grid-template-columns: repeat(3, 88px); font-size: 13px; color: var(--muted); font-weight: 600; text-align: center; margin-top: 6px; }
+.sb-result { text-align: center; margin-top: 14px; }
+.sb-badge { display: inline-block; font-size: 12px; font-weight: 650; letter-spacing: .05em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: #f1eee7; color: var(--navy); }
+.sb-badge.live { background: var(--up-bg); color: var(--up); }
+.sb-src { text-align: center; color: var(--muted); font-size: 12px; margin-top: 8px; line-height: 1.4; }
+.sb-sim { text-align: center; color: var(--down); font-size: 12px; font-weight: 600; margin-top: 6px; }

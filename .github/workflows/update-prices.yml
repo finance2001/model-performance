@@ -31,11 +31,14 @@ jobs:
       - name: Fetch prices
         run: python scripts/update_prices.py
 
+      - name: Fetch style box returns
+        run: python scripts/update_style_returns.py
+
       - name: Commit if prices changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices.json
+          git add data/prices.json data/style_returns.json
           if git diff --cached --quiet; then
             echo "No price changes to commit."
           else

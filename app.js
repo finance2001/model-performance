@@ -8,7 +8,6 @@ const PRICE_RELOAD_MS = 5 * 60 * 1000;
 
 let MODELS = null;
 let STYLE = null;
-let stylePick = "total";
 let PRICES = null;
 let loadError = null;
 let current = { view: "home" };
@@ -144,11 +143,11 @@ function viewHome() {
   wrap.appendChild(header("Daily returns", { action: { href: "/returns", label: "Returns" } }));
   const main = el("<main></main>");
   main.innerHTML = `
+    <div id="stylebox-wrap"></div>
     <p class="asof">${esc(pricesAsOfLine())}</p>
     <div class="list" id="models"></div>
     <div class="section index-head">Market indexes</div>
     <div class="list" id="indexes"></div>
-    <div id="stylebox-wrap"></div>
     <p class="note">Tap a model to see holdings. Open Returns for historical figures. ${esc(holdingsFootnote())}</p>
   `;
   const box = main.querySelector("#models");
@@ -192,7 +191,7 @@ function viewHome() {
     </div>`));
   }
   const sw = main.querySelector("#stylebox-wrap");
-  if (sw && STYLE && STYLE.proxies && STYLE.proxies.length) sw.appendChild(styleBoxCard());
+  if (sw && STYLE && STYLE.cells && STYLE.cells.length) sw.appendChild(styleBoxCard());
   wrap.appendChild(main);
   return wrap;
 }
@@ -200,16 +199,23 @@ function viewHome() {
 const SIZES = ["Large", "Mid", "Small"];
 const STYLES = ["Value", "Blend", "Growth"];
 function styleBoxCard() {
-  const proxies = STYLE.proxies;
-  const pick = proxies.find(p => p.id === stylePick) || proxies[0];
-  const cells = SIZES.map(sz => STYLES.map(st =>
-    `<div class="sb-cell${pick.size === sz && pick.style === st ? " on" : ""}"></div>`).join("")).join("");
-  const chips = proxies.map(p =>
-    `<button type="button" class="sb-chip${p.id === pick.id ? " on" : ""}" data-style-pick="${esc(p.id)}">${esc(p.label)}</button>`).join("");
+  const by = {};
+  for (const c of STYLE.cells) by[c.size + "|" + c.style] = c;
+  const cells = SIZES.map(sz => STYLES.map(st => {
+    const c = by[sz + "|" + st];
+    const v = c && c.pct != null && !Number.isNaN(c.pct) ? c.pct : null;
+    const strength = v == null ? 0 : Math.min(Math.abs(v) / 2, 1);
+    const tint = v == null || v === 0 ? "" :
+      ` style="background:color-mix(in srgb, var(${v > 0 ? "--up" : "--down"}) ${Math.round(6 + strength * 22)}%, #fff)"`;
+    return `<div class="sb-cell"${tint}>
+      <div class="sb-pct ${v == null ? "none" : cls(v)}">${pct(v, true)}</div>
+      <div class="sb-etf">${esc(c ? c.etf : "")}</div>
+    </div>`;
+  }).join("")).join("");
+  const sim = STYLE.simulated ? '<div class="sb-sim">Preview simulation: showing the last regular-session moves as if live.</div>' : "";
   return el(`<div>
-    <div class="section index-head">Market style</div>
+    <div class="section sb-head">Market style</div>
     <div class="card sb-card">
-      <div class="sb-chips">${chips}</div>
       <div class="sb-wrap">
         <div class="sb-side">${SIZES.map(s => `<span>${s}</span>`).join("")}</div>
         <div>
@@ -217,21 +223,18 @@ function styleBoxCard() {
           <div class="sb-top">${STYLES.map(s => `<span>${s}</span>`).join("")}</div>
         </div>
       </div>
-      <div class="sb-result">${esc(pick.size)} ${esc(pick.style)}</div>
-      <div class="sb-src">Morningstar style category of ${esc(pick.etf)}, an ETF that tracks this market. As of ${esc(styleAsOf())}.</div>
+      <div class="sb-result"><span class="sb-badge ${esc(STYLE.session)}">${esc(STYLE.session_label)}</span></div>
+      <div class="sb-src">${esc(styleCaption())}</div>
+      ${sim}
     </div>
   </div>`);
 }
-function styleAsOf() {
-  const d = new Date(STYLE.as_of + "T12:00:00");
-  return isNaN(d) ? STYLE.as_of : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+function styleCaption() {
+  const asOf = STYLE.updated_et_label ? " As of " + STYLE.updated_et_label + "." : "";
+  const what = STYLE.session === "pre" ? "Pre-market moves vs. the previous close" :
+    STYLE.session === "live" ? "Today's live moves" : "Today's closing moves";
+  return what + " of one ETF representing each style box." + (STYLE.session === "pre" ? " A dash means no recent pre-market trade." : "") + asOf;
 }
-document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-style-pick]");
-  if (!t) return;
-  stylePick = t.getAttribute("data-style-pick");
-  render();
-});
 
 function findP(slug) {
   return ((MODELS && MODELS.models) || []).find(p => p.slug === slug);
@@ -402,6 +405,7 @@ function loadJson(path) {
   });
 }
 function refreshPrices() {
+  loadJson("data/style_returns.json").then(d => { STYLE = d; }).catch(() => {});
   return loadJson("data/prices.json").then(data => {
     PRICES = data;
   }).catch(err => {
@@ -414,7 +418,7 @@ function boot() {
   Promise.all([
     loadJson("data/models.json"),
     loadJson("data/prices.json").catch(() => null),
-    loadJson("data/market_style.json").catch(() => null)
+    loadJson("data/style_returns.json").catch(() => null)
   ]).then(([models, prices, style]) => {
     MODELS = models;
     STYLE = style;
