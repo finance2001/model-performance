@@ -54,6 +54,10 @@ jobs:
               if git push; then
                 break
               fi
+              if [ "$attempt" = 3 ]; then
+                echo "Push failed after 3 attempts."
+                exit 1
+              fi
               sleep 3
             done
           fi
