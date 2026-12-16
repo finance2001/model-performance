@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-16",
+  "source": "Morningstar style box category as reported by Yahoo Finance for index-tracking ETFs",
+  "proxies": [
+    {
+      "id": "total",
+      "label": "Total US market",
+      "etf": "VTI",
+      "size": "Large",
+      "style": "Blend"
+    },
+    {
+      "id": "sp500",
+      "label": "S&P 500",
+      "etf": "VOO",
+      "size": "Large",
+      "style": "Blend"
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq-100",
+      "etf": "QQQ",
+      "size": "Large",
+      "style": "Growth"
+    },
+    {
+      "id": "dow",
+      "label": "Dow",
+      "etf": "DIA",
+      "size": "Large",
+      "style": "Value"
+    }
+  ]
+}

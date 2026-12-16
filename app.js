@@ -7,6 +7,8 @@ const MAG7_BENCH = ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA"];
 const PRICE_RELOAD_MS = 5 * 60 * 1000;
 
 let MODELS = null;
+let STYLE = null;
+let stylePick = "total";
 let PRICES = null;
 let loadError = null;
 let current = { view: "home" };
@@ -146,6 +148,7 @@ function viewHome() {
     <div class="list" id="models"></div>
     <div class="section index-head">Market indexes</div>
     <div class="list" id="indexes"></div>
+    <div id="stylebox-wrap"></div>
     <p class="note">Tap a model to see holdings. Open Returns for historical figures. ${esc(holdingsFootnote())}</p>
   `;
   const box = main.querySelector("#models");
@@ -188,9 +191,47 @@ function viewHome() {
       </div>
     </div>`));
   }
+  const sw = main.querySelector("#stylebox-wrap");
+  if (sw && STYLE && STYLE.proxies && STYLE.proxies.length) sw.appendChild(styleBoxCard());
   wrap.appendChild(main);
   return wrap;
 }
+
+const SIZES = ["Large", "Mid", "Small"];
+const STYLES = ["Value", "Blend", "Growth"];
+function styleBoxCard() {
+  const proxies = STYLE.proxies;
+  const pick = proxies.find(p => p.id === stylePick) || proxies[0];
+  const cells = SIZES.map(sz => STYLES.map(st =>
+    `<div class="sb-cell${pick.size === sz && pick.style === st ? " on" : ""}"></div>`).join("")).join("");
+  const chips = proxies.map(p =>
+    `<button type="button" class="sb-chip${p.id === pick.id ? " on" : ""}" data-style-pick="${esc(p.id)}">${esc(p.label)}</button>`).join("");
+  return el(`<div>
+    <div class="section index-head">Market style</div>
+    <div class="card sb-card">
+      <div class="sb-chips">${chips}</div>
+      <div class="sb-wrap">
+        <div class="sb-side">${SIZES.map(s => `<span>${s}</span>`).join("")}</div>
+        <div>
+          <div class="sb-grid">${cells}</div>
+          <div class="sb-top">${STYLES.map(s => `<span>${s}</span>`).join("")}</div>
+        </div>
+      </div>
+      <div class="sb-result">${esc(pick.size)} ${esc(pick.style)}</div>
+      <div class="sb-src">Morningstar style category of ${esc(pick.etf)}, an ETF that tracks this market. As of ${esc(styleAsOf())}.</div>
+    </div>
+  </div>`);
+}
+function styleAsOf() {
+  const d = new Date(STYLE.as_of + "T12:00:00");
+  return isNaN(d) ? STYLE.as_of : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-style-pick]");
+  if (!t) return;
+  stylePick = t.getAttribute("data-style-pick");
+  render();
+});
 
 function findP(slug) {
   return ((MODELS && MODELS.models) || []).find(p => p.slug === slug);
@@ -372,9 +413,11 @@ function boot() {
   if (canUseHash()) current = parsePath(location.hash);
   Promise.all([
     loadJson("data/models.json"),
-    loadJson("data/prices.json").catch(() => null)
-  ]).then(([models, prices]) => {
+    loadJson("data/prices.json").catch(() => null),
+    loadJson("data/market_style.json").catch(() => null)
+  ]).then(([models, prices, style]) => {
     MODELS = models;
+    STYLE = style;
     PRICES = prices;
     render();
   }).catch(err => {
