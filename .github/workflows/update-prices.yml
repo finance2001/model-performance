@@ -43,6 +43,17 @@ jobs:
             echo "No price changes to commit."
           else
             git commit -m "Update delayed market prices"
-            git pull --rebase
-            git push
+            # Another run may have pushed newer prices meanwhile. Keep this run's
+            # freshly fetched files if the rebase conflicts, and retry the push.
+            for attempt in 1 2 3; do
+              if ! git pull --rebase; then
+                git checkout --theirs -- data/prices.json data/style_returns.json
+                git add data/prices.json data/style_returns.json
+                GIT_EDITOR=true git rebase --continue
+              fi
+              if git push; then
+                break
+              fi
+              sleep 3
+            done
           fi
