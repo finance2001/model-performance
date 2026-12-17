@@ -15,7 +15,7 @@ Usage:
   python3 scripts/update_style_returns.py --verify   # check each candidate's Morningstar box cell
   SESSION=live|pre|close python3 ... # PREVIEW ONLY: force a session label (marks file simulated)
 """
-import json, os, re, sys, urllib.request, http.cookiejar
+import json, os, re, sys, urllib.request, urllib.error, http.cookiejar
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -45,9 +45,17 @@ op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
 op.addheaders = [("User-Agent", "Mozilla/5.0")]
 try: op.open("https://fc.yahoo.com", timeout=20)
 except Exception: pass
-crumb = op.open("https://query2.finance.yahoo.com/v1/test/getcrumb", timeout=20).read().decode()
+import time
+def _open(url, timeout):
+    # Yahoo sometimes answers 429 Too Many Requests; back off and retry before giving up.
+    for i in range(4):
+        try: return op.open(url, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == 3: raise
+            time.sleep(5 * (i + 1))
+crumb = _open("https://query2.finance.yahoo.com/v1/test/getcrumb", 20).read().decode()
 
-def get(url): return json.load(op.open(url, timeout=25))
+def get(url): return json.load(_open(url, 25))
 
 def verify():
     bad = 0

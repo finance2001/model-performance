@@ -32,6 +32,8 @@ jobs:
         run: python scripts/update_prices.py
 
       - name: Fetch style box returns
+        # Non-fatal: if Yahoo rate-limits, keep the last style box numbers and still save prices.
+        continue-on-error: true
         run: python scripts/update_style_returns.py
 
       - name: Commit if prices changed
