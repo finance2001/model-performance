@@ -101,3 +101,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .sb-badge.live { background: var(--up-bg); color: var(--up); }
 .sb-src { text-align: center; color: var(--muted); font-size: 12px; margin-top: 8px; line-height: 1.4; }
 .sb-sim { text-align: center; color: var(--down); font-size: 12px; font-weight: 600; margin-top: 6px; }
+
+/* Index YTD returns at the bottom of the Historical returns tab */
+.ytd-block .row.index-row { padding-right: 18px; }
+.ytd-block .row .chg .p { font-variant-numeric: tabular-nums; }

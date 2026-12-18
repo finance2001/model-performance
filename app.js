@@ -326,6 +326,37 @@ function latestReturn(p) {
   return null;
 }
 
+function indexYtdSection() {
+  const y = PRICES && PRICES.index_ytd;
+  const items = (y && y.indexes) || [];
+  const by = {};
+  for (const it of items) if (it && it.symbol) by[it.symbol] = it;
+  if (!INDEXES.some(ix => by[ix.symbol] && by[ix.symbol].ytd_pct != null)) return null;
+  const year = y.year || "";
+  const rows = INDEXES.map(ix => {
+    const it = by[ix.symbol];
+    const v = it && it.ytd_pct != null && !Number.isNaN(it.ytd_pct) ? it.ytd_pct : null;
+    return `<div class="row index-row">
+      <div class="meta"><div class="name">${esc(ix.name)}</div></div>
+      <div class="chg"><div class="p ${cls(v)}">${pct(v, true)}</div></div>
+    </div>`;
+  }).join("");
+  const base = INDEXES.map(ix => by[ix.symbol] && by[ix.symbol].base_date).find(Boolean);
+  let baseLabel = "";
+  if (base) {
+    const d = new Date(base + "T12:00:00");
+    if (!Number.isNaN(d.getTime())) {
+      baseLabel = " Measured from the " + d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) + " close.";
+    }
+  }
+  const asOf = PRICES && PRICES.updated_et_label ? " Prices as of " + PRICES.updated_et_label + "." : "";
+  return el(`<div class="ytd-block">
+    <div class="section">${esc(String(year))} YTD return · Market indexes</div>
+    <div class="list">${rows}</div>
+    <p class="note">${esc((baseLabel + asOf).trim())}</p>
+  </div>`);
+}
+
 function viewReturns() {
   const wrap = document.createElement("div");
   wrap.appendChild(header("Historical returns", { back: "/" }));
@@ -353,6 +384,8 @@ function viewReturns() {
       <span class="chev">›</span>
     </button>`));
   }
+  const ytd = indexYtdSection();
+  if (ytd) main.appendChild(ytd);
   main.appendChild(backFoot("/", "← Daily returns"));
   wrap.appendChild(main);
   return wrap;

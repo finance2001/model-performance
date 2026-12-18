@@ -2,6 +2,10 @@
 """Fetch delayed Yahoo quotes for model holdings and write data/prices.json.
 
 Stdlib only. Set FORCE=1 to run outside 9:25 AM–4:20 PM America/New_York.
+
+Also writes index_ytd: year-to-date % return for the S&P 500, Nasdaq and Dow,
+(latest price / last trading-day close of the prior calendar year - 1) * 100.
+Only percentages and the base date are stored (no index levels).
 """
 from __future__ import annotations
 
@@ -12,7 +16,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -150,6 +154,87 @@ def fetch_chart(sym: str) -> tuple[dict | None, str | None]:
     return quote_from_meta(meta), meta.get("marketState")
 
 
+def fetch_index_ytd(sym: str, current_price: float | None, year: int) -> dict | None:
+    """YTD % for an index: latest price vs. the last daily close of the prior calendar year.
+
+    Uses explicit period1/period2 (from Dec 1 of the prior year) so the prior-year close
+    is always in the window, including right after New Year and late in the year.
+    """
+    start = datetime(year - 1, 12, 1, tzinfo=TZ)
+    end = datetime.now(TZ) + timedelta(days=1)
+    qs = urllib.parse.urlencode({
+        "period1": int(start.timestamp()),
+        "period2": int(end.timestamp()),
+        "interval": "1d",
+    })
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?{qs}"
+    data = http_get_json(url)
+    results = ((data or {}).get("chart") or {}).get("result") or []
+    if not results:
+        return None
+    res = results[0]
+    meta = res.get("meta") or {}
+    try:
+        tz = ZoneInfo(meta.get("exchangeTimezoneName") or "America/New_York")
+    except Exception:
+        tz = TZ
+    stamps = res.get("timestamp") or []
+    closes = (((res.get("indicators") or {}).get("quote") or [{}])[0]).get("close") or []
+    base_close = None
+    base_date = None
+    for t, c in zip(stamps, closes):
+        if c is None:
+            continue
+        d = datetime.fromtimestamp(t, tz).date()
+        if d.year == year - 1 and (base_date is None or d > base_date):
+            try:
+                base_close = float(c)
+                base_date = d
+            except (TypeError, ValueError):
+                continue
+    price = current_price
+    if price is None:
+        price = meta.get("regularMarketPrice")
+    try:
+        price = float(price)
+    except (TypeError, ValueError):
+        return None
+    if base_close in (None, 0) or base_date is None:
+        return None
+    return {
+        "ytd_pct": round((price / base_close - 1.0) * 100.0, 4),
+        "base_date": base_date.isoformat(),
+    }
+
+
+def build_index_ytd(quotes: dict, previous: dict | None, now: datetime) -> dict | None:
+    """index_ytd block for prices.json. Keeps the previous value for an index if Yahoo fails."""
+    year = now.year
+    prev = previous if isinstance(previous, dict) and previous.get("year") == year else {}
+    prev_items = {i.get("symbol"): i for i in (prev.get("indexes") or []) if isinstance(i, dict)}
+    items = []
+    for sym in INDEX_SYMBOLS:
+        row = quotes.get(sym) or {}
+        cur = row.get("price")
+        got = None
+        try:
+            got = fetch_index_ytd(sym, cur, year)
+        except Exception as e:  # never let YTD break the price update
+            log(f"  YTD fetch error for {sym}: {e}")
+        time.sleep(0.25)
+        if got:
+            items.append({"symbol": sym, **got})
+            log(f"  YTD {sym}: {got['ytd_pct']:+.2f}% vs {got['base_date']} close")
+        elif sym in prev_items:
+            items.append(prev_items[sym])
+            log(f"  YTD {sym}: kept previous value")
+        else:
+            log(f"  YTD {sym}: unavailable")
+    if not items:
+        return previous if isinstance(previous, dict) else None
+    return {"year": year, "indexes": items}
+
+
 def infer_market_state(now: datetime) -> str:
     if now.weekday() >= 5:
         return "CLOSED"
@@ -229,6 +314,10 @@ def main() -> int:
         "market_state": market_state,
         "quotes": {s: quotes[s] for s in symbols if s in quotes},
     }
+    prev_file = load_json(PRICES_PATH) or {}
+    index_ytd = build_index_ytd(out["quotes"], prev_file.get("index_ytd"), now)
+    if index_ytd:
+        out["index_ytd"] = index_ytd
     PRICES_PATH.parent.mkdir(parents=True, exist_ok=True)
     PRICES_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     still_missing = [s for s in symbols if s not in out["quotes"]]
