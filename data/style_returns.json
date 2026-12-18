@@ -1,72 +1,72 @@
 {
- "updated_utc": "2026-12-18T20:50:41Z",
- "updated_et_label": "Fri, Dec 18, 2026, 3:50 PM ET",
- "session": "live",
- "session_label": "Live",
+ "updated_utc": "2026-12-18T21:02:39Z",
+ "updated_et_label": "Fri, Dec 18, 2026, 4:02 PM ET",
+ "session": "close",
+ "session_label": "Close",
  "simulated": false,
  "cells": [
   {
    "size": "Large",
    "style": "Value",
    "etf": "IWD",
-   "pct": 1.429,
-   "quote_et": "3:50 PM"
+   "pct": 1.3699,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Large",
    "style": "Blend",
    "etf": "IWB",
-   "pct": 1.3247,
-   "quote_et": "3:50 PM"
+   "pct": 1.4185,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Large",
    "style": "Growth",
    "etf": "IWF",
-   "pct": 1.2598,
-   "quote_et": "3:50 PM"
+   "pct": 1.4893,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Mid",
    "style": "Value",
    "etf": "IWS",
-   "pct": 1.1443,
-   "quote_et": "3:50 PM"
+   "pct": 1.0489,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Mid",
    "style": "Blend",
    "etf": "IWR",
-   "pct": 1.1312,
-   "quote_et": "3:50 PM"
+   "pct": 1.0841,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Mid",
    "style": "Growth",
    "etf": "IWP",
-   "pct": 1.1521,
-   "quote_et": "3:50 PM"
+   "pct": 1.2576,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Small",
    "style": "Value",
    "etf": "IWN",
-   "pct": 0.5764,
-   "quote_et": "3:50 PM"
+   "pct": 0.5509,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Small",
    "style": "Blend",
    "etf": "IWM",
-   "pct": 0.6379,
-   "quote_et": "3:50 PM"
+   "pct": 0.6549,
+   "quote_et": "3:59 PM"
   },
   {
    "size": "Small",
    "style": "Growth",
    "etf": "IWO",
-   "pct": 0.7451,
-   "quote_et": "3:50 PM"
+   "pct": 0.7206,
+   "quote_et": "3:59 PM"
   }
  ]
 }
