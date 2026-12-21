@@ -182,112 +182,107 @@
         {
           "symbol": "ABBV",
           "name": "AbbVie Inc",
-          "weight": 0.058829250200272014
+          "weight": 0.059578390012742115
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
-          "weight": 0.048291771744268984
+          "weight": 0.05062640398306119
         },
         {
           "symbol": "CSCO",
           "name": "Cisco Systems Inc",
-          "weight": 0.06187101000234451
+          "weight": 0.0830362125827173
         },
         {
           "symbol": "EXPE",
           "name": "Expedia Group Inc",
-          "weight": 0.045183025828637445
+          "weight": 0.042204363067126285
         },
         {
           "symbol": "HAS",
           "name": "Hasbro Inc",
-          "weight": 0.04720160019942096
+          "weight": 0.04165884393952253
         },
         {
           "symbol": "HD",
           "name": "The Home Depot Inc",
-          "weight": 0.03345640659033544
-        },
-        {
-          "symbol": "JNJ",
-          "name": "Johnson & Johnson",
-          "weight": 0.06054604389347451
+          "weight": 0.03276529618202336
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
-          "weight": 0.051809194722592385
+          "weight": 0.05111727118130181
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
-          "weight": 0.059248119309955175
+          "weight": 0.05617832560204994
         },
         {
           "symbol": "MCD",
           "name": "McDonald's Corp",
-          "weight": 0.04503278750632113
+          "weight": 0.04839374764782382
         },
         {
           "symbol": "MO",
           "name": "Altria Group Inc",
-          "weight": 0.04888455766927857
+          "weight": 0.04931568640394306
         },
         {
           "symbol": "MPC",
           "name": "Marathon Petroleum Corp",
-          "weight": 0.06284491671484725
+          "weight": 0.05703682525584961
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
-          "weight": 0.03273108973778231
+          "weight": 0.03398364128445322
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "weight": 0.04860089618634879
+          "weight": 0.04339113149925745
         },
         {
           "symbol": "PM",
           "name": "Philip Morris International Inc",
-          "weight": 0.04360905805993939
+          "weight": 0.041252562211041316
         },
         {
           "symbol": "SNDK",
           "name": "SanDisk Corp Ordinary Shares",
-          "weight": 0.032067199700429316
+          "weight": 0.02601860480268296
         },
         {
           "symbol": "SNSXX",
           "name": "Schwab U.S. Treasury Money Fund\u2122 Investor Shares",
-          "weight": 0.01987373666660627
+          "weight": 0.020754588118770574
         },
         {
           "symbol": "STX",
           "name": "Seagate Technology Holdings PLC",
-          "weight": 0.029767640545925844
+          "weight": 0.034650037620530726
         },
         {
           "symbol": "TPR",
           "name": "Tapestry Inc",
-          "weight": 0.0445181406082449
+          "weight": 0.04327246894413044
         },
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
-          "weight": 0.05137615283375968
+          "weight": 0.05084215408329211
         },
         {
           "symbol": "VLO",
           "name": "Valero Energy Corp",
-          "weight": 0.054522921604833546
+          "weight": 0.05416799188665319
         },
         {
           "symbol": "CASH",
           "name": "Cash",
-          "weight": 0.019748343603622303
+          "weight": 0.07975545369102699
         }
       ],
       "performance": {
@@ -352,7 +347,8 @@
           -0.87,
           0.54
         ]
-      }
+      },
+      "holdings_note": "Updated Dec 21, 2026 from current holdings"
     },
     {
       "name": "4 Income 100",
