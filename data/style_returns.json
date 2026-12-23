@@ -1,72 +1,72 @@
 {
- "updated_utc": "2026-12-23T00:06:44Z",
- "updated_et_label": "Tue, Dec 22, 2026, 7:06 PM ET",
- "session": "close",
- "session_label": "Close",
+ "updated_utc": "2026-12-23T14:03:10Z",
+ "updated_et_label": "Wed, Dec 23, 2026, 9:03 AM ET",
+ "session": "pre",
+ "session_label": "Pre-market",
  "simulated": false,
  "cells": [
   {
    "size": "Large",
    "style": "Value",
-   "etf": "IWD",
-   "pct": 0.3218,
-   "quote_et": "4:00 PM"
+   "etf": "VTV",
+   "pct": 0.2952,
+   "quote_et": "8:36 AM"
   },
   {
    "size": "Large",
    "style": "Blend",
-   "etf": "IWB",
-   "pct": -0.3942,
-   "quote_et": "4:00 PM"
+   "etf": "IVV",
+   "pct": -0.0273,
+   "quote_et": "8:46 AM"
   },
   {
    "size": "Large",
    "style": "Growth",
    "etf": "IWF",
-   "pct": -1.2758,
-   "quote_et": "4:00 PM"
+   "pct": -0.0802,
+   "quote_et": "8:54 AM"
   },
   {
    "size": "Mid",
    "style": "Value",
    "etf": "IWS",
-   "pct": 0.0607,
-   "quote_et": "4:00 PM"
+   "pct": null,
+   "quote_et": null
   },
   {
    "size": "Mid",
    "style": "Blend",
-   "etf": "IWR",
-   "pct": -0.2233,
-   "quote_et": "4:00 PM"
+   "etf": "VO",
+   "pct": 0.0625,
+   "quote_et": "8:34 AM"
   },
   {
    "size": "Mid",
    "style": "Growth",
    "etf": "IWP",
-   "pct": -1.2819,
-   "quote_et": "4:00 PM"
+   "pct": null,
+   "quote_et": null
   },
   {
    "size": "Small",
    "style": "Value",
    "etf": "IWN",
-   "pct": -0.1718,
-   "quote_et": "4:00 PM"
+   "pct": null,
+   "quote_et": null
   },
   {
    "size": "Small",
    "style": "Blend",
    "etf": "IWM",
-   "pct": -0.7512,
-   "quote_et": "4:00 PM"
+   "pct": 0.0527,
+   "quote_et": "9:02 AM"
   },
   {
    "size": "Small",
    "style": "Growth",
    "etf": "IWO",
-   "pct": -1.2504,
-   "quote_et": "4:00 PM"
+   "pct": null,
+   "quote_et": null
   }
  ]
 }
