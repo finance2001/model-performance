@@ -182,107 +182,112 @@
         {
           "symbol": "ABBV",
           "name": "AbbVie Inc",
-          "weight": 0.059578390012742115
+          "weight": 0.060136214349175925
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
-          "weight": 0.05062640398306119
+          "weight": 0.05074292901851225
         },
         {
           "symbol": "CSCO",
           "name": "Cisco Systems Inc",
-          "weight": 0.0830362125827173
+          "weight": 0.04884563990011566
         },
         {
           "symbol": "EXPE",
           "name": "Expedia Group Inc",
-          "weight": 0.042204363067126285
+          "weight": 0.041480916585735245
+        },
+        {
+          "symbol": "GILD",
+          "name": "Gilead Sciences Inc",
+          "weight": 0.047381387342754176
         },
         {
           "symbol": "HAS",
           "name": "Hasbro Inc",
-          "weight": 0.04165884393952253
+          "weight": 0.04259830493246683
         },
         {
           "symbol": "HD",
           "name": "The Home Depot Inc",
-          "weight": 0.03276529618202336
+          "weight": 0.033054316033262456
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
-          "weight": 0.05111727118130181
+          "weight": 0.05140481966198476
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
-          "weight": 0.05617832560204994
+          "weight": 0.05693878162207951
         },
         {
           "symbol": "MCD",
           "name": "McDonald's Corp",
-          "weight": 0.04839374764782382
+          "weight": 0.048714580917869225
         },
         {
           "symbol": "MO",
           "name": "Altria Group Inc",
-          "weight": 0.04931568640394306
+          "weight": 0.04988569774290477
         },
         {
           "symbol": "MPC",
           "name": "Marathon Petroleum Corp",
-          "weight": 0.05703682525584961
+          "weight": 0.05719533777992644
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
-          "weight": 0.03398364128445322
+          "weight": 0.032870705108733314
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "weight": 0.04339113149925745
+          "weight": 0.042878213547705324
         },
         {
           "symbol": "PM",
           "name": "Philip Morris International Inc",
-          "weight": 0.041252562211041316
+          "weight": 0.04202558145836274
         },
         {
           "symbol": "SNDK",
           "name": "SanDisk Corp Ordinary Shares",
-          "weight": 0.02601860480268296
+          "weight": 0.024728648010370627
         },
         {
           "symbol": "SNSXX",
           "name": "Schwab U.S. Treasury Money Fund\u2122 Investor Shares",
-          "weight": 0.020754588118770574
+          "weight": 0.020715305378837465
         },
         {
           "symbol": "STX",
           "name": "Seagate Technology Holdings PLC",
-          "weight": 0.034650037620530726
+          "weight": 0.034317773109663136
         },
         {
           "symbol": "TPR",
           "name": "Tapestry Inc",
-          "weight": 0.04327246894413044
+          "weight": 0.04293023070088746
         },
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
-          "weight": 0.05084215408329211
+          "weight": 0.050253062202389856
         },
         {
           "symbol": "VLO",
           "name": "Valero Energy Corp",
-          "weight": 0.05416799188665319
+          "weight": 0.0548740678625977
         },
         {
           "symbol": "CASH",
           "name": "Cash",
-          "weight": 0.07975545369102699
+          "weight": 0.06602748673366504
         }
       ],
       "performance": {
@@ -348,7 +353,7 @@
           0.54
         ]
       },
-      "holdings_note": "Updated Dec 21, 2026 from current holdings"
+      "holdings_note": "Updated Dec 23, 2026 from current holdings"
     },
     {
       "name": "4 Income 100",
