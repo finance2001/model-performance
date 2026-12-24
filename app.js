@@ -80,6 +80,38 @@ function inceptionLine(slug, h) {
   return `<div class="incep">${label}${val}</div>`;
 }
 
+// Holdings sort: "az" (ticker A–Z, default) or "day" (highest daily return first).
+// CASH and unpriced rows always sit at the bottom.
+let holdSort = "az";
+function holdSortKey(h) {
+  return String(h.symbol || h.name || "").toUpperCase();
+}
+function holdPinned(h) {
+  return !!h.unpriced || (h.symbol || "").toUpperCase() === "CASH";
+}
+function sortHoldings(list, mode, q) {
+  const top = [], bottom = [];
+  for (const h of list) (holdPinned(h) ? bottom : top).push(h);
+  const byName = (a, b) => holdSortKey(a).localeCompare(holdSortKey(b));
+  if (mode === "day") {
+    top.sort((a, b) => {
+      const ca = holdingChange(a, q), cb = holdingChange(b, q);
+      if (ca == null && cb == null) return byName(a, b);
+      if (ca == null) return 1;
+      if (cb == null) return -1;
+      return cb - ca || byName(a, b);
+    });
+  } else {
+    top.sort(byName);
+  }
+  bottom.sort((a, b) => {
+    const ac = (a.symbol || "").toUpperCase() === "CASH", bc = (b.symbol || "").toUpperCase() === "CASH";
+    if (ac !== bc) return ac ? 1 : -1;
+    return byName(a, b);
+  });
+  return top.concat(bottom);
+}
+
 function el(html) {
   const d = document.createElement("div");
   d.innerHTML = html.trim();
@@ -288,14 +320,19 @@ function viewPortfolio(slug) {
   const main = el("<main></main>");
   const q = quotes();
   const day = modelDayPct(p, q);
-  const holds = [...(p.holdings || [])].sort((a, b) => (b.weight || 0) - (a.weight || 0));
+  const holds = sortHoldings(p.holdings || [], holdSort, q);
   main.innerHTML = `
     <p class="asof">${esc(pricesAsOfLine())}</p>
     <section class="hero">
       <div class="label">Today</div>
       <div class="pct ${cls(day)}">${pct(day, true)}</div>
     </section>
-    <div class="section">Holdings</div>
+    <div class="section section-row"><span>Holdings</span>
+      <div class="sort-toggle" role="group" aria-label="Sort holdings">
+        <button type="button" class="sort-btn ${holdSort === "az" ? "on" : ""}" data-sort="az" aria-pressed="${holdSort === "az"}">A–Z</button>
+        <button type="button" class="sort-btn ${holdSort === "day" ? "on" : ""}" data-sort="day" aria-pressed="${holdSort === "day"}">Day %</button>
+      </div>
+    </div>
     <div class="list" id="holds"></div>
     <p class="note">${esc(holdingsFootnote(p, holds))}</p>
   `;
@@ -444,6 +481,17 @@ function viewPortfolioReturns(slug) {
 }
 
 document.addEventListener("click", (e) => {
+  const sb = e.target.closest("[data-sort]");
+  if (sb) {
+    const mode = sb.getAttribute("data-sort") === "day" ? "day" : "az";
+    if (mode !== holdSort) {
+      holdSort = mode;
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+    }
+    return;
+  }
   const t = e.target.closest("[data-go]");
   if (!t) return;
   e.preventDefault();
