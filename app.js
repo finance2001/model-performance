@@ -80,7 +80,8 @@ function inceptionLine(slug, h) {
   return `<div class="incep">${label}${val}</div>`;
 }
 
-// Holdings sort: "az" (ticker A–Z, default) or "day" (highest daily return first).
+// Holdings sort: "az" (ticker A–Z, default), "day" (highest daily return first),
+// or "since" (highest since-inception return first).
 // CASH and unpriced rows always sit at the bottom.
 let holdSort = "az";
 function holdSortKey(h) {
@@ -89,7 +90,14 @@ function holdSortKey(h) {
 function holdPinned(h) {
   return !!h.unpriced || (h.symbol || "").toUpperCase() === "CASH";
 }
-function sortHoldings(list, mode, q) {
+function sincePct(slug, h) {
+  const info = inceptionInfo(slug, h);
+  return info && info.pct != null ? info.pct : null;
+}
+function modelHasSince(p) {
+  return !!p && (p.holdings || []).some(h => sincePct(p.slug, h) != null);
+}
+function sortHoldings(list, mode, q, slug) {
   const top = [], bottom = [];
   for (const h of list) (holdPinned(h) ? bottom : top).push(h);
   const byName = (a, b) => holdSortKey(a).localeCompare(holdSortKey(b));
@@ -100,6 +108,14 @@ function sortHoldings(list, mode, q) {
       if (ca == null) return 1;
       if (cb == null) return -1;
       return cb - ca || byName(a, b);
+    });
+  } else if (mode === "since") {
+    top.sort((a, b) => {
+      const pa = sincePct(slug, a), pb = sincePct(slug, b);
+      if (pa == null && pb == null) return byName(a, b);
+      if (pa == null) return 1;
+      if (pb == null) return -1;
+      return pb - pa || byName(a, b);
     });
   } else {
     top.sort(byName);
@@ -320,7 +336,9 @@ function viewPortfolio(slug) {
   const main = el("<main></main>");
   const q = quotes();
   const day = modelDayPct(p, q);
-  const holds = sortHoldings(p.holdings || [], holdSort, q);
+  const hasSince = modelHasSince(p);
+  const sortMode = holdSort === "since" && !hasSince ? "az" : holdSort;
+  const holds = sortHoldings(p.holdings || [], sortMode, q, p.slug);
   main.innerHTML = `
     <p class="asof">${esc(pricesAsOfLine())}</p>
     <section class="hero">
@@ -329,8 +347,9 @@ function viewPortfolio(slug) {
     </section>
     <div class="section section-row"><span>Holdings</span>
       <div class="sort-toggle" role="group" aria-label="Sort holdings">
-        <button type="button" class="sort-btn ${holdSort === "az" ? "on" : ""}" data-sort="az" aria-pressed="${holdSort === "az"}">A–Z</button>
-        <button type="button" class="sort-btn ${holdSort === "day" ? "on" : ""}" data-sort="day" aria-pressed="${holdSort === "day"}">Day %</button>
+        <button type="button" class="sort-btn ${sortMode === "az" ? "on" : ""}" data-sort="az" aria-pressed="${sortMode === "az"}">A–Z</button>
+        <button type="button" class="sort-btn ${sortMode === "day" ? "on" : ""}" data-sort="day" aria-pressed="${sortMode === "day"}">Day %</button>
+        ${hasSince ? `<button type="button" class="sort-btn ${sortMode === "since" ? "on" : ""}" data-sort="since" aria-pressed="${sortMode === "since"}">Since %</button>` : ""}
       </div>
     </div>
     <div class="list" id="holds"></div>
@@ -483,7 +502,8 @@ function viewPortfolioReturns(slug) {
 document.addEventListener("click", (e) => {
   const sb = e.target.closest("[data-sort]");
   if (sb) {
-    const mode = sb.getAttribute("data-sort") === "day" ? "day" : "az";
+    const raw = sb.getAttribute("data-sort");
+    const mode = raw === "day" || raw === "since" ? raw : "az";
     if (mode !== holdSort) {
       holdSort = mode;
       const y = window.scrollY;
