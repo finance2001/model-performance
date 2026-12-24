@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-24T18:23:23Z",
-  "updated_et_label": "Thu Dec 24, 2026, 1:23 PM ET",
+  "updated_utc": "2026-12-24T18:36:54Z",
+  "updated_et_label": "Thu Dec 24, 2026, 1:36 PM ET",
   "market_state": "REGULAR",
   "quotes": {
     "ADT": {
@@ -94,9 +94,9 @@
       "change_pct": 0.0
     },
     "TM": {
-      "price": 221.3,
+      "price": 221.43,
       "prev_close": 222.05,
-      "change_pct": -0.3377617653681603
+      "change_pct": -0.2792163927043479
     },
     "VZ": {
       "price": 51.38,
@@ -194,9 +194,9 @@
       "change_pct": -0.838131692267087
     },
     "TPR": {
-      "price": 129.98,
+      "price": 129.87,
       "prev_close": 122.76,
-      "change_pct": 5.881394591071998
+      "change_pct": 5.791788856304985
     },
     "TXN": {
       "price": 293.69,
@@ -299,24 +299,24 @@
       "change_pct": 1.1954459203035965
     },
     "SCCO": {
-      "price": 143.0,
+      "price": 142.69,
       "prev_close": 143.69,
-      "change_pct": -0.4802004314844441
+      "change_pct": -0.6959426543252836
     },
     "SHEL": {
-      "price": 98.07,
+      "price": 98.05,
       "prev_close": 97.47,
-      "change_pct": 0.6155740227762331
+      "change_pct": 0.5950548886836958
     },
     "SMG": {
-      "price": 51.918,
+      "price": 51.93,
       "prev_close": 51.22,
-      "change_pct": 1.3627489262007038
+      "change_pct": 1.3861772745021494
     },
     "TRGP": {
-      "price": 316.622,
+      "price": 316.52,
       "prev_close": 311.17,
-      "change_pct": 1.7520969245107167
+      "change_pct": 1.7193174149178796
     },
     "TROW": {
       "price": 95.12,
@@ -499,9 +499,9 @@
       "change_pct": 0.5385252692626306
     },
     "SG": {
-      "price": 12.335,
+      "price": 12.28,
       "prev_close": 12.54,
-      "change_pct": -1.6347687400318844
+      "change_pct": -2.0733652312599666
     },
     "TENB": {
       "price": 56.62,
@@ -539,9 +539,9 @@
       "change_pct": 0.02164502164501734
     },
     "SCHP": {
-      "price": 25.02,
+      "price": 25.03,
       "prev_close": 25.05,
-      "change_pct": -0.11976047904192069
+      "change_pct": -0.07984031936127574
     },
     "BLV": {
       "price": 63.915,
@@ -624,14 +624,14 @@
       "change_pct": 0.02565418163161908
     },
     "SCHQ": {
-      "price": 29.115,
+      "price": 29.13,
       "prev_close": 29.16,
-      "change_pct": -0.15432098765432684
+      "change_pct": -0.10288065843621788
     },
     "SPHY": {
-      "price": 22.215,
+      "price": 22.21,
       "prev_close": 22.17,
-      "change_pct": 0.20297699594045174
+      "change_pct": 0.1804239963915162
     },
     "GLTR": {
       "price": 15.13,
@@ -649,9 +649,9 @@
       "change_pct": 0.42227801871717685
     },
     "SCHY": {
-      "price": 32.545,
+      "price": 32.56,
       "prev_close": 32.24,
-      "change_pct": 0.946029776674937
+      "change_pct": 0.9925558312655095
     },
     "XLP": {
       "price": 88.96,
@@ -791,7 +791,7 @@
       "invested_date": "2026-11-05"
     },
     "1-dg-100|TM": {
-      "pct": 0.7076,
+      "pct": 0.7668,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
@@ -891,7 +891,7 @@
       "invested_date": "2026-07-02"
     },
     "3-lciag-100|TPR": {
-      "pct": 78.9252,
+      "pct": 78.7737,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
@@ -1061,27 +1061,27 @@
       "invested_date": "2026-11-06"
     },
     "4-income-100|SCCO": {
-      "pct": 47.2413,
+      "pct": 46.9221,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|SHEL": {
-      "pct": 4.9116,
+      "pct": 4.8902,
       "basis": "entry",
       "invested_date": "2026-12-18"
     },
     "4-income-100|SMG": {
-      "pct": -14.7659,
+      "pct": -14.7462,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|TM": {
-      "pct": 2.8279,
+      "pct": 2.8883,
       "basis": "entry",
       "invested_date": "2026-11-06"
     },
     "4-income-100|TRGP": {
-      "pct": 95.4569,
+      "pct": 95.3939,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
@@ -1276,7 +1276,7 @@
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|SG": {
-      "pct": 0.1624,
+      "pct": -0.2842,
       "basis": "entry",
       "invested_date": "2026-12-21"
     },
@@ -1318,7 +1318,7 @@
       "invested_date": "2026-01-02"
     },
     "6-fi-100|SCHP": {
-      "pct": -0.5982,
+      "pct": -0.5585,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1408,7 +1408,7 @@
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|SCHP": {
-      "pct": -0.5982,
+      "pct": -0.5585,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1424,17 +1424,17 @@
       "invested_date": "2025-07-17"
     },
     "new-bond-etf|SCHQ": {
-      "pct": -5.768,
+      "pct": -5.7194,
       "basis": "entry",
       "invested_date": "2025-07-17"
     },
     "new-bond-etf|SCHP": {
-      "pct": -2.2036,
+      "pct": -2.1645,
       "basis": "entry",
       "invested_date": "2023-12-12"
     },
     "new-bond-etf|SPHY": {
-      "pct": -5.9481,
+      "pct": -5.9692,
       "basis": "entry",
       "invested_date": "2025-07-17"
     },
@@ -1469,19 +1469,19 @@
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SCHY": {
-      "pct": 12.4459,
+      "pct": 12.4977,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SCHQ": {
-      "pct": -3.458,
+      "pct": -3.4082,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SCHP": {
-      "pct": -0.5982,
+      "pct": -0.5585,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1493,7 +1493,7 @@
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SPHY": {
-      "pct": 0.82,
+      "pct": 0.7973,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1514,7 +1514,7 @@
       "invested_date": "2025-07-14"
     },
     "new-equity-etf|SCHY": {
-      "pct": 18.6496,
+      "pct": 18.7043,
       "basis": "entry",
       "invested_date": "2025-07-14"
     },
