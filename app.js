@@ -55,6 +55,31 @@ function modelDayPct(model, q) {
   }
   return sum;
 }
+// Since-inception line under a holding: "Since 1/2/26  +12.34%".
+// Shown only when the holding has an invested_date and/or a computed percentage.
+function shortDate(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ""));
+  if (!m) return "";
+  return `${Number(m[2])}/${Number(m[3])}/${m[1].slice(2)}`;
+}
+function inceptionInfo(slug, h) {
+  if (!h || h.unpriced || !h.symbol || h.symbol.toUpperCase() === "CASH") return null;
+  const si = (PRICES && PRICES.since_inception) || {};
+  const row = si[slug + "|" + h.symbol];
+  const date = h.invested_date || (row && row.invested_date) || "";
+  const p = row && row.pct != null && !Number.isNaN(row.pct) ? row.pct : null;
+  if (!date && p == null) return null;
+  return { date, pct: p };
+}
+function inceptionLine(slug, h) {
+  const info = inceptionInfo(slug, h);
+  if (!info) return "";
+  const d = shortDate(info.date);
+  const label = d ? `Since ${esc(d)}` : "Since inception";
+  const val = info.pct == null ? "" : ` <span class="ip ${cls(info.pct)}">${pct(info.pct, true)}</span>`;
+  return `<div class="incep">${label}${val}</div>`;
+}
+
 function el(html) {
   const d = document.createElement("div");
   d.innerHTML = html.trim();
@@ -131,9 +156,20 @@ function pricesAsOfLine() {
   if (label) return "Prices as of " + label + ", about 15 minutes delayed.";
   return "Live prices have not loaded yet.";
 }
-function holdingsFootnote() {
-  const asOf = (MODELS && MODELS.holdings_as_of) || "Thursday, Nov 12, 2026, 2:19 PM ET";
-  return "Holdings and weights are from the Morningstar snapshot on " + asOf + ".";
+function holdingsFootnote(model, holds) {
+  const asOf = (model && model.holdings_as_of) || (MODELS && MODELS.holdings_as_of) || "Thursday, Nov 12, 2026, 2:19 PM ET";
+  let note = "Holdings and weights are from the Morningstar snapshot on " + asOf + ".";
+  const si = (PRICES && PRICES.since_inception) || {};
+  let entry = false, close = false;
+  for (const h of holds || []) {
+    if (!model || !inceptionInfo(model.slug, h)) continue;
+    const row = si[model.slug + "|" + h.symbol];
+    if ((row && row.basis === "entry") || h.inception_ref) entry = true;
+    else close = true;
+  }
+  if (entry) note += " “Since” shows the first purchase date and the price return versus average cost.";
+  if (close) note += " “Since” shows the date invested and the total return since then, with dividends reinvested.";
+  return note;
 }
 
 function viewHome() {
@@ -261,7 +297,7 @@ function viewPortfolio(slug) {
     </section>
     <div class="section">Holdings</div>
     <div class="list" id="holds"></div>
-    <p class="note">${esc(holdingsFootnote())}</p>
+    <p class="note">${esc(holdingsFootnote(p, holds))}</p>
   `;
   const box = main.querySelector("#holds");
   if (!holds.length) box.innerHTML = `<div class="empty">No holdings.</div>`;
@@ -286,6 +322,7 @@ function viewPortfolio(slug) {
       <div class="meta">
         <div class="name">${esc(title)}</div>
         <div class="sub">${esc(sub)}</div>
+        ${inceptionLine(p.slug, h)}
       </div>
       <div class="chg">${rhs}</div>
     </div>`));

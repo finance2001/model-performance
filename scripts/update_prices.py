@@ -6,6 +6,10 @@ Stdlib only. Set FORCE=1 to run outside 9:25 AM–4:20 PM America/New_York.
 Also writes index_ytd: year-to-date % return for the S&P 500, Nasdaq and Dow,
 (latest price / last trading-day close of the prior calendar year - 1) * 100.
 Only percentages and the base date are stored (no index levels).
+
+Also writes since_inception: for holdings with "invested_date" (and/or a private
+"inception_ref") the since-inception % return, keyed "<model slug>|<symbol>".
+Percentages only.
 """
 from __future__ import annotations
 
@@ -235,6 +239,224 @@ def build_index_ytd(quotes: dict, previous: dict | None, now: datetime) -> dict 
     return {"year": year, "indexes": items}
 
 
+
+# ---------------------------------------------------------------------------
+# Since-inception return per position
+# ---------------------------------------------------------------------------
+# A holding in data/models.json may carry:
+#   "invested_date": "YYYY-MM-DD"   -> baseline is the market close ON that date
+#                                      (or the first trading day after it, e.g. a
+#                                      Jan 1 holiday rolls to Jan 2), total return.
+#   "inception_ref": "<id>"         -> baseline is a private entry price kept in the
+#                                      INCEPTION_BASIS_JSON secret / env (or the
+#                                      git-ignored local file data/inception_basis.local.json),
+#                                      shape {"<id>": <entry price per share>}.
+# Only the invested date (models.json) and the resulting percentage
+# (prices.json "since_inception") are ever written. No prices, entry prices,
+# dollar amounts or share counts are stored in the published files.
+BASIS_LOCAL_PATH = ROOT / "data" / "inception_basis.local.json"
+
+
+def load_private_basis() -> dict:
+    raw = os.environ.get("INCEPTION_BASIS_JSON", "").strip()
+    data = None
+    if raw:
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            log("  INCEPTION_BASIS_JSON is not valid JSON; ignoring it.")
+    if data is None and BASIS_LOCAL_PATH.exists():
+        try:
+            data = json.loads(BASIS_LOCAL_PATH.read_text(encoding="utf-8"))
+        except ValueError:
+            log("  local inception basis file is not valid JSON; ignoring it.")
+    if isinstance(data, dict) and isinstance(data.get("basis"), dict):
+        data = data["basis"]
+    return data if isinstance(data, dict) else {}
+
+
+def inception_positions(models_data: dict) -> list[dict]:
+    out = []
+    for m in models_data.get("models") or []:
+        slug = m.get("slug")
+        for h in m.get("holdings") or []:
+            if h.get("unpriced"):
+                continue
+            sym = (h.get("symbol") or "").strip()
+            if not sym or sym.upper() == "CASH" or not slug:
+                continue
+            date = (h.get("invested_date") or "").strip() or None
+            ref = (h.get("inception_ref") or "").strip() or None
+            if not date and not ref:
+                continue
+            out.append({"key": f"{slug}|{sym}", "symbol": sym, "date": date, "ref": ref})
+    return out
+
+
+def fetch_daily_history(sym: str, start: datetime) -> dict | None:
+    end = datetime.now(TZ) + timedelta(days=1)
+    qs = urllib.parse.urlencode({
+        "period1": int(start.timestamp()),
+        "period2": int(end.timestamp()),
+        "interval": "1d",
+        "events": "div,split",
+    })
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?{qs}"
+    data = http_get_json(url)
+    results = ((data or {}).get("chart") or {}).get("result") or []
+    if not results:
+        return None
+    res = results[0]
+    meta = res.get("meta") or {}
+    try:
+        tz = ZoneInfo(meta.get("exchangeTimezoneName") or "America/New_York")
+    except Exception:
+        tz = TZ
+    ind = res.get("indicators") or {}
+    closes = ((ind.get("quote") or [{}])[0]).get("close") or []
+    adjs = ((ind.get("adjclose") or [{}])[0]).get("adjclose") or []
+    bars = []
+    for i, t in enumerate(res.get("timestamp") or []):
+        c = closes[i] if i < len(closes) else None
+        if c is None:
+            continue
+        a = adjs[i] if i < len(adjs) else None
+        try:
+            c = float(c)
+            a = float(a) if a is not None else c
+        except (TypeError, ValueError):
+            continue
+        if c <= 0:
+            continue
+        bars.append((datetime.fromtimestamp(t, tz).date(), c, a))
+    splits = []
+    raw_splits = []
+    for k, v in ((res.get("events") or {}).get("splits") or {}).items():
+        try:
+            num = float(v.get("numerator"))
+            den = float(v.get("denominator"))
+            if num > 0 and den > 0:
+                raw_splits.append((datetime.fromtimestamp(int(k), tz).date(), num / den))
+        except (TypeError, ValueError, AttributeError):
+            continue
+    # Keep only real splits: the close must actually drop (or jump) by roughly the
+    # split ratio. Yahoo also lists small stock dividends (e.g. 101:100) and other
+    # events that do not change the share price, and those must not rescale cost basis.
+    for sd, ratio in raw_splits:
+        before = [b for b in bars if b[0] < sd]
+        after = [b for b in bars if b[0] >= sd]
+        if abs(ratio - 1.0) < 0.2 or not before or not after:
+            continue
+        observed = before[-1][1] / after[0][1] if after[0][1] else None
+        if observed and 0.6 * ratio <= observed <= 1.4 * ratio:
+            splits.append((sd, ratio))
+    first_trade = None
+    if meta.get("firstTradeDate"):
+        try:
+            first_trade = datetime.fromtimestamp(int(meta["firstTradeDate"]), tz).date()
+        except (TypeError, ValueError, OSError):
+            first_trade = None
+    return {"bars": bars, "splits": splits, "first_trade": first_trade}
+
+
+def _latest_adj_factor(hist: dict) -> float:
+    bars = hist["bars"]
+    if not bars:
+        return 1.0
+    _, c, a = bars[-1]
+    return a / c if c else 1.0
+
+
+def inception_from_date(hist: dict, date_str: str, current: float) -> dict | None:
+    """Total return from the close on invested_date (or the next trading day) to now.
+
+    Dividends are included through Yahoo's adjclose: the baseline is the adjusted close
+    on the baseline day, and today's price is scaled by the latest adjclose/close ratio
+    (normally 1) so both ends are on the same adjusted basis.
+    """
+    try:
+        d0 = datetime.strptime(date_str, "%Y-%m-%d").date()
+    except ValueError:
+        return None
+    bars = hist["bars"]
+    base = next((b for b in bars if b[0] >= d0), None)
+    if base is None or base[2] <= 0:
+        return None
+    if hist.get("first_trade") and base[0] == hist["first_trade"] and base[0] > d0:
+        pass  # launched after the invested date; measured from its first trading day
+    pct = (current * _latest_adj_factor(hist) / base[2] - 1.0) * 100.0
+    return {"pct": round(pct, 4), "baseline_date": base[0].isoformat(), "basis": "close"}
+
+
+def inception_from_entry(hist: dict | None, entry: float, date_str: str | None, current: float) -> dict | None:
+    """Price return vs. a private average entry price, adjusted for later splits."""
+    if not entry or entry <= 0:
+        return None
+    adj_entry = float(entry)
+    if hist and date_str:
+        try:
+            d0 = datetime.strptime(date_str, "%Y-%m-%d").date()
+            for sd, ratio in hist["splits"]:
+                if sd > d0:
+                    adj_entry /= ratio
+        except ValueError:
+            pass
+    pct = (current / adj_entry - 1.0) * 100.0
+    return {"pct": round(pct, 4), "basis": "entry"}
+
+
+def build_since_inception(models_data: dict, quotes: dict, previous: dict | None) -> dict | None:
+    positions = inception_positions(models_data)
+    prev = previous if isinstance(previous, dict) else {}
+    if not positions:
+        return None
+    basis = load_private_basis()
+    histories: dict[str, dict | None] = {}
+    out = {}
+    for p in positions:
+        sym = p["symbol"]
+        row = quotes.get(sym) or {}
+        cur = row.get("price")
+        got = None
+        try:
+            cur = float(cur) if cur is not None else None
+        except (TypeError, ValueError):
+            cur = None
+        if cur is not None:
+            try:
+                if p["ref"]:
+                    entry = basis.get(p["ref"])
+                    if entry is not None:
+                        hist = None
+                        if p["date"]:
+                            if sym not in histories:
+                                histories[sym] = fetch_daily_history(sym, datetime.now(TZ) - timedelta(days=365 * 15))
+                                time.sleep(0.2)
+                            hist = histories[sym]
+                        got = inception_from_entry(hist, float(entry), p["date"], cur)
+                elif p["date"]:
+                    d0 = datetime.strptime(p["date"], "%Y-%m-%d").replace(tzinfo=TZ)
+                    hk = sym
+                    if hk not in histories or histories.get(hk + "#start", d0) > d0:
+                        histories[hk] = fetch_daily_history(sym, d0 - timedelta(days=7))
+                        histories[hk + "#start"] = d0
+                        time.sleep(0.2)
+                    hist = histories[hk]
+                    if hist:
+                        got = inception_from_date(hist, p["date"], cur)
+            except Exception as e:  # never let inception returns break the price update
+                log(f"  inception error for {p['key']}: {e}")
+        if got:
+            if p["date"]:
+                got["invested_date"] = p["date"]
+            out[p["key"]] = got
+        elif p["key"] in prev:
+            out[p["key"]] = prev[p["key"]]
+            log(f"  inception {p['key']}: kept previous value")
+        else:
+            log(f"  inception {p['key']}: unavailable")
+    return out or None
+
 def infer_market_state(now: datetime) -> str:
     if now.weekday() >= 5:
         return "CLOSED"
@@ -318,6 +540,14 @@ def main() -> int:
     index_ytd = build_index_ytd(out["quotes"], prev_file.get("index_ytd"), now)
     if index_ytd:
         out["index_ytd"] = index_ytd
+    try:
+        since_inception = build_since_inception(models, out["quotes"], prev_file.get("since_inception"))
+    except Exception as e:  # never let inception returns break the price update
+        log(f"Since-inception update failed: {e}")
+        since_inception = prev_file.get("since_inception")
+    if since_inception:
+        out["since_inception"] = since_inception
+        log(f"Since-inception returns: {len(since_inception)} positions")
     PRICES_PATH.parent.mkdir(parents=True, exist_ok=True)
     PRICES_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     still_missing = [s for s in symbols if s not in out["quotes"]]

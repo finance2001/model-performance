@@ -10,87 +10,121 @@
         {
           "symbol": "ADT",
           "name": "ADT Inc",
-          "weight": 0.04772409040986514
+          "weight": 0.04772409040986514,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|ADT"
         },
         {
           "symbol": "BP",
           "name": "BP PLC ADR",
-          "weight": 0.04763505336837756
+          "weight": 0.04763505336837756,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|BP"
         },
         {
           "symbol": "CHCO",
           "name": "City Holding Co",
-          "weight": 0.037468298562124996
+          "weight": 0.037468298562124996,
+          "invested_date": "2022-02-28",
+          "inception_ref": "1-dg-100|CHCO"
         },
         {
           "symbol": "DINO",
           "name": "HF Sinclair Corp",
-          "weight": 0.07561441226767
+          "weight": 0.07561441226767,
+          "invested_date": "2026-02-18",
+          "inception_ref": "1-dg-100|DINO"
         },
         {
           "symbol": "EIG",
           "name": "Employers Holdings Inc",
-          "weight": 0.03832654951375856
+          "weight": 0.03832654951375856,
+          "invested_date": "2022-02-28",
+          "inception_ref": "1-dg-100|EIG"
         },
         {
           "symbol": "EIX",
           "name": "Edison International",
-          "weight": 0.046571710197041566
+          "weight": 0.046571710197041566,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|EIX"
         },
         {
           "symbol": "FAST",
           "name": "Fastenal Co",
-          "weight": 0.06618716086806438
+          "weight": 0.06618716086806438,
+          "invested_date": "2022-02-28",
+          "inception_ref": "1-dg-100|FAST"
         },
         {
           "symbol": "FBP",
           "name": "First BanCorp",
-          "weight": 0.03770985581950826
+          "weight": 0.03770985581950826,
+          "invested_date": "2026-02-18",
+          "inception_ref": "1-dg-100|FBP"
         },
         {
           "symbol": "HRB",
           "name": "H&R Block Inc",
-          "weight": 0.05333210145744898
+          "weight": 0.05333210145744898,
+          "invested_date": "2026-06-01",
+          "inception_ref": "1-dg-100|HRB"
         },
         {
           "symbol": "INFY",
           "name": "Infosys Ltd ADR",
-          "weight": 0.02505341750144207
+          "weight": 0.02505341750144207,
+          "invested_date": "2022-02-28",
+          "inception_ref": "1-dg-100|INFY"
         },
         {
           "symbol": "IPAR",
           "name": "Interparfums Inc",
-          "weight": 0.03697328095215693
+          "weight": 0.03697328095215693,
+          "invested_date": "2025-07-01",
+          "inception_ref": "1-dg-100|IPAR"
         },
         {
           "symbol": "NOG",
           "name": "Northern Oil & Gas Inc",
-          "weight": 0.05522629956765313
+          "weight": 0.05522629956765313,
+          "invested_date": "2026-07-08",
+          "inception_ref": "1-dg-100|NOG"
         },
         {
           "symbol": "NVO",
           "name": "Novo Nordisk AS ADR",
-          "weight": 0.02229487518848929
+          "weight": 0.02229487518848929,
+          "invested_date": "2025-07-01",
+          "inception_ref": "1-dg-100|NVO"
         },
         {
           "symbol": "NXST",
           "name": "Nexstar Media Group Inc",
-          "weight": 0.050968486838860995
+          "weight": 0.050968486838860995,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|NXST"
         },
         {
           "symbol": "OFG",
           "name": "OFG Bancorp",
-          "weight": 0.04464643178270011
+          "weight": 0.04464643178270011,
+          "invested_date": "2026-05-05",
+          "inception_ref": "1-dg-100|OFG"
         },
         {
           "symbol": "REPYY",
           "name": "Repsol SA ADR",
-          "weight": 0.04995842418890324
+          "weight": 0.04995842418890324,
+          "invested_date": "2026-05-15",
+          "inception_ref": "1-dg-100|REPYY"
         },
         {
           "symbol": "RITM",
           "name": "Rithm Capital Corp",
-          "weight": 0.046354714882137625
+          "weight": 0.046354714882137625,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|RITM"
         },
         {
           "symbol": "SNSXX",
@@ -100,17 +134,23 @@
         {
           "symbol": "TM",
           "name": "Toyota Motor Corp ADR",
-          "weight": 0.04365299567842069
+          "weight": 0.04365299567842069,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|TM"
         },
         {
           "symbol": "VZ",
           "name": "Verizon Communications Inc",
-          "weight": 0.04097612182421169
+          "weight": 0.04097612182421169,
+          "invested_date": "2024-06-07",
+          "inception_ref": "1-dg-100|VZ"
         },
         {
           "symbol": "YUMC",
           "name": "Yum China Holdings Inc",
-          "weight": 0.04702941254824296
+          "weight": 0.04702941254824296,
+          "invested_date": "2026-11-05",
+          "inception_ref": "1-dg-100|YUMC"
         },
         {
           "symbol": "CASH",
@@ -182,82 +222,114 @@
         {
           "symbol": "ABBV",
           "name": "AbbVie Inc",
-          "weight": 0.060136214349175925
+          "weight": 0.060136214349175925,
+          "invested_date": "2026-05-13",
+          "inception_ref": "3-lciag-100|ABBV"
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
-          "weight": 0.05074292901851225
+          "weight": 0.05074292901851225,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|AMGN"
         },
         {
           "symbol": "CSCO",
           "name": "Cisco Systems Inc",
-          "weight": 0.04884563990011566
+          "weight": 0.04884563990011566,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|CSCO"
         },
         {
           "symbol": "EXPE",
           "name": "Expedia Group Inc",
-          "weight": 0.041480916585735245
+          "weight": 0.041480916585735245,
+          "invested_date": "2025-12-08",
+          "inception_ref": "3-lciag-100|EXPE"
         },
         {
           "symbol": "GILD",
           "name": "Gilead Sciences Inc",
-          "weight": 0.047381387342754176
+          "weight": 0.047381387342754176,
+          "invested_date": "2026-12-23",
+          "inception_ref": "3-lciag-100|GILD"
         },
         {
           "symbol": "HAS",
           "name": "Hasbro Inc",
-          "weight": 0.04259830493246683
+          "weight": 0.04259830493246683,
+          "invested_date": "2026-11-06",
+          "inception_ref": "3-lciag-100|HAS"
         },
         {
           "symbol": "HD",
           "name": "The Home Depot Inc",
-          "weight": 0.033054316033262456
+          "weight": 0.033054316033262456,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|HD"
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
-          "weight": 0.05140481966198476
+          "weight": 0.05140481966198476,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|KO"
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
-          "weight": 0.05693878162207951
+          "weight": 0.05693878162207951,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|LLY"
         },
         {
           "symbol": "MCD",
           "name": "McDonald's Corp",
-          "weight": 0.048714580917869225
+          "weight": 0.048714580917869225,
+          "invested_date": "2026-11-06",
+          "inception_ref": "3-lciag-100|MCD"
         },
         {
           "symbol": "MO",
           "name": "Altria Group Inc",
-          "weight": 0.04988569774290477
+          "weight": 0.04988569774290477,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|MO"
         },
         {
           "symbol": "MPC",
           "name": "Marathon Petroleum Corp",
-          "weight": 0.05719533777992644
+          "weight": 0.05719533777992644,
+          "invested_date": "2026-07-24",
+          "inception_ref": "3-lciag-100|MPC"
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
-          "weight": 0.032870705108733314
+          "weight": 0.032870705108733314,
+          "invested_date": "2026-06-29",
+          "inception_ref": "3-lciag-100|MU"
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "weight": 0.042878213547705324
+          "weight": 0.042878213547705324,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|NVDA"
         },
         {
           "symbol": "PM",
           "name": "Philip Morris International Inc",
-          "weight": 0.04202558145836274
+          "weight": 0.04202558145836274,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|PM"
         },
         {
           "symbol": "SNDK",
           "name": "SanDisk Corp Ordinary Shares",
-          "weight": 0.024728648010370627
+          "weight": 0.024728648010370627,
+          "invested_date": "2026-05-13",
+          "inception_ref": "3-lciag-100|SNDK"
         },
         {
           "symbol": "SNSXX",
@@ -267,22 +339,30 @@
         {
           "symbol": "STX",
           "name": "Seagate Technology Holdings PLC",
-          "weight": 0.034317773109663136
+          "weight": 0.034317773109663136,
+          "invested_date": "2026-07-02",
+          "inception_ref": "3-lciag-100|STX"
         },
         {
           "symbol": "TPR",
           "name": "Tapestry Inc",
-          "weight": 0.04293023070088746
+          "weight": 0.04293023070088746,
+          "invested_date": "2025-03-20",
+          "inception_ref": "3-lciag-100|TPR"
         },
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
-          "weight": 0.050253062202389856
+          "weight": 0.050253062202389856,
+          "invested_date": "2026-05-13",
+          "inception_ref": "3-lciag-100|TXN"
         },
         {
           "symbol": "VLO",
           "name": "Valero Energy Corp",
-          "weight": 0.0548740678625977
+          "weight": 0.0548740678625977,
+          "invested_date": "2026-08-13",
+          "inception_ref": "3-lciag-100|VLO"
         },
         {
           "symbol": "CASH",
@@ -363,172 +443,240 @@
         {
           "symbol": "ABBV",
           "name": "AbbVie Inc",
-          "weight": 0.025532684037008157
+          "weight": 0.025532684037008157,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|ABBV"
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
-          "weight": 0.02394981789428887
+          "weight": 0.02394981789428887,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|AMGN"
         },
         {
           "symbol": "BBWI",
           "name": "Bath & Body Works Inc",
-          "weight": 0.024206671305696693
+          "weight": 0.024206671305696693,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|BBWI"
         },
         {
           "symbol": "BBY",
           "name": "Best Buy Co Inc",
-          "weight": 0.027911627877045
+          "weight": 0.027911627877045,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|BBY"
         },
         {
           "symbol": "BMY",
           "name": "Bristol-Myers Squibb Co",
-          "weight": 0.0252284890164389
+          "weight": 0.0252284890164389,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|BMY"
         },
         {
           "symbol": "BP",
           "name": "BP PLC ADR",
-          "weight": 0.02646977929353001
+          "weight": 0.02646977929353001,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|BP"
         },
         {
           "symbol": "BX",
           "name": "Blackstone Inc",
-          "weight": 0.02353532699705626
+          "weight": 0.02353532699705626,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|BX"
         },
         {
           "symbol": "CL",
           "name": "Colgate-Palmolive Co",
-          "weight": 0.02450571806616801
+          "weight": 0.02450571806616801,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|CL"
         },
         {
           "symbol": "CMCSA",
           "name": "Comcast Corp Class A",
-          "weight": 0.01757772683611717
+          "weight": 0.01757772683611717,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|CMCSA"
         },
         {
           "symbol": "CSCO",
           "name": "Cisco Systems Inc",
-          "weight": 0.023452786957442635
+          "weight": 0.023452786957442635,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|CSCO"
         },
         {
           "symbol": "DRI",
           "name": "Darden Restaurants Inc",
-          "weight": 0.021969192699655263
+          "weight": 0.021969192699655263,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|DRI"
         },
         {
           "symbol": "GSK",
           "name": "GSK PLC ADR",
-          "weight": 0.023305334073115924
+          "weight": 0.023305334073115924,
+          "invested_date": "2026-11-06",
+          "inception_ref": "4-income-100|GSK"
         },
         {
           "symbol": "HAS",
           "name": "Hasbro Inc",
-          "weight": 0.028296684156761162
+          "weight": 0.028296684156761162,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|HAS"
         },
         {
           "symbol": "HD",
           "name": "The Home Depot Inc",
-          "weight": 0.020448665271600098
+          "weight": 0.020448665271600098,
+          "invested_date": "2026-07-17",
+          "inception_ref": "4-income-100|HD"
         },
         {
           "symbol": "HPQ",
           "name": "HP Inc",
-          "weight": 0.023051334588501532
+          "weight": 0.023051334588501532,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|HPQ"
         },
         {
           "symbol": "HRB",
           "name": "H&R Block Inc",
-          "weight": 0.019964896700440934
+          "weight": 0.019964896700440934,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|HRB"
         },
         {
           "symbol": "IBM",
           "name": "International Business Machines Corp",
-          "weight": 0.020120407731007886
+          "weight": 0.020120407731007886,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|IBM"
         },
         {
           "symbol": "INFY",
           "name": "Infosys Ltd ADR",
-          "weight": 0.02392575537426592
+          "weight": 0.02392575537426592,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|INFY"
         },
         {
           "symbol": "ITW",
           "name": "Illinois Tool Works Inc",
-          "weight": 0.01990871351415478
+          "weight": 0.01990871351415478,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|ITW"
         },
         {
           "symbol": "KMB",
           "name": "Kimberly-Clark Corp",
-          "weight": 0.016687469554616745
+          "weight": 0.016687469554616745,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|KMB"
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
-          "weight": 0.028740161996719103
+          "weight": 0.028740161996719103,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|KO"
         },
         {
           "symbol": "LMT",
           "name": "Lockheed Martin Corp",
-          "weight": 0.020184313307440943
+          "weight": 0.020184313307440943,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|LMT"
         },
         {
           "symbol": "MCD",
           "name": "McDonald's Corp",
-          "weight": 0.017395523196129404
+          "weight": 0.017395523196129404,
+          "invested_date": "2025-12-09",
+          "inception_ref": "4-income-100|MCD"
         },
         {
           "symbol": "MDT",
           "name": "Medtronic PLC",
-          "weight": 0.022428674913395914
+          "weight": 0.022428674913395914,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|MDT"
         },
         {
           "symbol": "MO",
           "name": "Altria Group Inc",
-          "weight": 0.025220934504338672
+          "weight": 0.025220934504338672,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|MO"
         },
         {
           "symbol": "NVO",
           "name": "Novo Nordisk AS ADR",
-          "weight": 0.02369262872678771
+          "weight": 0.02369262872678771,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|NVO"
         },
         {
           "symbol": "PAYX",
           "name": "Paychex Inc",
-          "weight": 0.023350605186368414
+          "weight": 0.023350605186368414,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|PAYX"
         },
         {
           "symbol": "PEP",
           "name": "PepsiCo Inc",
-          "weight": 0.020277541582692668
+          "weight": 0.020277541582692668,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|PEP"
         },
         {
           "symbol": "PG",
           "name": "Procter & Gamble Co",
-          "weight": 0.02243096924670043
+          "weight": 0.02243096924670043,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|PG"
         },
         {
           "symbol": "PM",
           "name": "Philip Morris International Inc",
-          "weight": 0.023288154553006514
+          "weight": 0.023288154553006514,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|PM"
         },
         {
           "symbol": "SBUX",
           "name": "Starbucks Corp",
-          "weight": 0.02406296769774565
+          "weight": 0.02406296769774565,
+          "invested_date": "2026-11-06",
+          "inception_ref": "4-income-100|SBUX"
         },
         {
           "symbol": "SCCO",
           "name": "Southern Copper Corp",
-          "weight": 0.03100774673246367
+          "weight": 0.03100774673246367,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|SCCO"
         },
         {
           "symbol": "SHEL",
           "name": "Shell PLC ADR",
-          "weight": 0.02357511409411747
+          "weight": 0.02357511409411747,
+          "invested_date": "2026-12-18",
+          "inception_ref": "4-income-100|SHEL"
         },
         {
           "symbol": "SMG",
           "name": "The Scotts Miracle Gro Co Class A",
-          "weight": 0.018106654601831047
+          "weight": 0.018106654601831047,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|SMG"
         },
         {
           "symbol": "SNSXX",
@@ -538,32 +686,44 @@
         {
           "symbol": "TM",
           "name": "Toyota Motor Corp ADR",
-          "weight": 0.023083231417369166
+          "weight": 0.023083231417369166,
+          "invested_date": "2026-11-06",
+          "inception_ref": "4-income-100|TM"
         },
         {
           "symbol": "TRGP",
           "name": "Targa Resources Corp",
-          "weight": 0.023946348414657655
+          "weight": 0.023946348414657655,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|TRGP"
         },
         {
           "symbol": "TROW",
           "name": "T. Rowe Price Group Inc",
-          "weight": 0.018436087288749962
+          "weight": 0.018436087288749962,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|TROW"
         },
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
-          "weight": 0.026851533971661627
+          "weight": 0.026851533971661627,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|TXN"
         },
         {
           "symbol": "UNP",
           "name": "Union Pacific Corp",
-          "weight": 0.02524169542277708
+          "weight": 0.02524169542277708,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|UNP"
         },
         {
           "symbol": "VZ",
           "name": "Verizon Communications Inc",
-          "weight": 0.024956694458877295
+          "weight": 0.024956694458877295,
+          "invested_date": "2025-09-09",
+          "inception_ref": "4-income-100|VZ"
         },
         {
           "symbol": "CASH",
@@ -636,202 +796,282 @@
         {
           "symbol": "ADPT",
           "name": "Adaptive Biotechnologies Corp",
-          "weight": 0.027252593556070133
+          "weight": 0.027252593556070133,
+          "invested_date": "2026-11-11",
+          "inception_ref": "5-price-momentum-100|ADPT"
         },
         {
           "symbol": "AMC",
           "name": "AMC Entertainment Holdings Inc Class A",
-          "weight": 0.025612879204799294
+          "weight": 0.025612879204799294,
+          "invested_date": "2026-10-27",
+          "inception_ref": "5-price-momentum-100|AMC"
         },
         {
           "symbol": "APPN",
           "name": "Appian Corp Class A",
-          "weight": 0.022481344002064422
+          "weight": 0.022481344002064422,
+          "invested_date": "2026-12-02",
+          "inception_ref": "5-price-momentum-100|APPN"
         },
         {
           "symbol": "ARDT",
           "name": "Ardent Health Inc",
-          "weight": 0.024499910837869458
+          "weight": 0.024499910837869458,
+          "invested_date": "2026-12-21",
+          "inception_ref": "5-price-momentum-100|ARDT"
         },
         {
           "symbol": "ATRC",
           "name": "AtriCure Inc",
-          "weight": 0.022530054206839727
+          "weight": 0.022530054206839727,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|ATRC"
         },
         {
           "symbol": "AZTA",
           "name": "Azenta Inc",
-          "weight": 0.023649360566807973
+          "weight": 0.023649360566807973,
+          "invested_date": "2026-12-22",
+          "inception_ref": "5-price-momentum-100|AZTA"
         },
         {
           "symbol": "BB",
           "name": "BlackBerry Ltd",
-          "weight": 0.030802121498361156
+          "weight": 0.030802121498361156,
+          "invested_date": "2026-07-10",
+          "inception_ref": "5-price-momentum-100|BB"
         },
         {
           "symbol": "CAKE",
           "name": "The Cheesecake Factory Inc",
-          "weight": 0.02731481921619887
+          "weight": 0.02731481921619887,
+          "invested_date": "2026-07-30",
+          "inception_ref": "5-price-momentum-100|CAKE"
         },
         {
           "symbol": "CBRL",
           "name": "Cracker Barrel Old Country Store Inc",
-          "weight": 0.01691138140482791
+          "weight": 0.01691138140482791,
+          "invested_date": "2026-10-27",
+          "inception_ref": "5-price-momentum-100|CBRL"
         },
         {
           "symbol": "CDNA",
           "name": "CareDx Inc",
-          "weight": 0.02657541467736058
+          "weight": 0.02657541467736058,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|CDNA"
         },
         {
           "symbol": "CRCT",
           "name": "Cricut Inc Class A",
-          "weight": 0.02698650278211661
+          "weight": 0.02698650278211661,
+          "invested_date": "2026-11-25",
+          "inception_ref": "5-price-momentum-100|CRCT"
         },
         {
           "symbol": "ECPG",
           "name": "Encore Capital Group Inc",
-          "weight": 0.02190563597216513
+          "weight": 0.02190563597216513,
+          "invested_date": "2026-11-11",
+          "inception_ref": "5-price-momentum-100|ECPG"
         },
         {
           "symbol": "ETON",
           "name": "Eton Pharmaceuticals Inc",
-          "weight": 0.025253145633039896
+          "weight": 0.025253145633039896,
+          "invested_date": "2026-12-02",
+          "inception_ref": "5-price-momentum-100|ETON"
         },
         {
           "symbol": "FOSL",
           "name": "Fossil Group Inc",
-          "weight": 0.020608634953070415
+          "weight": 0.020608634953070415,
+          "invested_date": "2026-12-02",
+          "inception_ref": "5-price-momentum-100|FOSL"
         },
         {
           "symbol": "FTK",
           "name": "Flotek Industries Inc",
-          "weight": 0.012080802359697766
+          "weight": 0.012080802359697766,
+          "invested_date": "2026-08-12",
+          "inception_ref": "5-price-momentum-100|FTK"
         },
         {
           "symbol": "GCT",
           "name": "GigaCloud Technology Inc Class A",
-          "weight": 0.02691076166663445
+          "weight": 0.02691076166663445,
+          "invested_date": "2026-11-11",
+          "inception_ref": "5-price-momentum-100|GCT"
         },
         {
           "symbol": "GKOS",
           "name": "Glaukos Corp",
-          "weight": 0.02656615952858595
+          "weight": 0.02656615952858595,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|GKOS"
         },
         {
           "symbol": "GRAL",
           "name": "GRAIL Inc",
-          "weight": 0.016729321505463066
+          "weight": 0.016729321505463066,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|GRAL"
         },
         {
           "symbol": "GTN",
           "name": "Gray Media Inc",
-          "weight": 0.025730635757575795
+          "weight": 0.025730635757575795,
+          "invested_date": "2026-12-08",
+          "inception_ref": "5-price-momentum-100|GTN"
         },
         {
           "symbol": "HPE",
           "name": "Hewlett Packard Enterprise Co",
-          "weight": 0.02802293253775151
+          "weight": 0.02802293253775151,
+          "invested_date": "2026-07-16",
+          "inception_ref": "5-price-momentum-100|HPE"
         },
         {
           "symbol": "IBTA",
           "name": "Ibotta Inc Class A",
-          "weight": 0.02244484807526379
+          "weight": 0.02244484807526379,
+          "invested_date": "2026-12-02",
+          "inception_ref": "5-price-momentum-100|IBTA"
         },
         {
           "symbol": "IOVA",
           "name": "Iovance Biotherapeutics Inc",
-          "weight": 0.013116707447034788
+          "weight": 0.013116707447034788,
+          "invested_date": "2026-10-05",
+          "inception_ref": "5-price-momentum-100|IOVA"
         },
         {
           "symbol": "KNSA",
           "name": "Kiniksa Pharmaceuticals International PLC Class A",
-          "weight": 0.025588219794798868
+          "weight": 0.025588219794798868,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|KNSA"
         },
         {
           "symbol": "KSS",
           "name": "Kohl's Corp",
-          "weight": 0.02007525716144419
+          "weight": 0.02007525716144419,
+          "invested_date": "2026-12-02",
+          "inception_ref": "5-price-momentum-100|KSS"
         },
         {
           "symbol": "LIND",
           "name": "Lindblad Expeditions Holdings Inc",
-          "weight": 0.028922528801298943
+          "weight": 0.028922528801298943,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|LIND"
         },
         {
           "symbol": "MRNA",
           "name": "Moderna Inc",
-          "weight": 0.02244759733714469
+          "weight": 0.02244759733714469,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|MRNA"
         },
         {
           "symbol": "NAVN",
           "name": "Navan Inc Class A",
-          "weight": 0.0228879619329225
+          "weight": 0.0228879619329225,
+          "invested_date": "2026-12-15",
+          "inception_ref": "5-price-momentum-100|NAVN"
         },
         {
           "symbol": "OSCR",
           "name": "Oscar Health Inc Class A",
-          "weight": 0.016450743626019962
+          "weight": 0.016450743626019962,
+          "invested_date": "2026-07-10",
+          "inception_ref": "5-price-momentum-100|OSCR"
         },
         {
           "symbol": "P",
           "name": "Everpure Inc Class A",
-          "weight": 0.02505608022035565
+          "weight": 0.02505608022035565,
+          "invested_date": "2026-10-05",
+          "inception_ref": "5-price-momentum-100|P"
         },
         {
           "symbol": "PAYC",
           "name": "Paycom Software Inc",
-          "weight": 0.020782531013720223
+          "weight": 0.020782531013720223,
+          "invested_date": "2026-10-27",
+          "inception_ref": "5-price-momentum-100|PAYC"
         },
         {
           "symbol": "PRCH",
           "name": "Porch Group Inc Ordinary Shares - Class A",
-          "weight": 0.025902978800063873
+          "weight": 0.025902978800063873,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|PRCH"
         },
         {
           "symbol": "QMCO",
           "name": "Quantum Corp Shs Dlt & Storage Systems Group",
-          "weight": 0.03298648351629671
+          "weight": 0.03298648351629671,
+          "invested_date": "2026-09-04",
+          "inception_ref": "5-price-momentum-100|QMCO"
         },
         {
           "symbol": "REPL",
           "name": "Replimune Group Inc",
-          "weight": 0.022521071885580002
+          "weight": 0.022521071885580002,
+          "invested_date": "2026-12-02",
+          "inception_ref": "5-price-momentum-100|REPL"
         },
         {
           "symbol": "SDGR",
           "name": "Schrodinger Inc Ordinary Shares",
-          "weight": 0.020435368494378065
+          "weight": 0.020435368494378065,
+          "invested_date": "2026-11-05",
+          "inception_ref": "5-price-momentum-100|SDGR"
         },
         {
           "symbol": "SG",
           "name": "Sweetgreen Inc Class A",
-          "weight": 0.024501212015248203
+          "weight": 0.024501212015248203,
+          "invested_date": "2026-12-21",
+          "inception_ref": "5-price-momentum-100|SG"
         },
         {
           "symbol": "TENB",
           "name": "Tenable Holdings Inc",
-          "weight": 0.0331673681586743
+          "weight": 0.0331673681586743,
+          "invested_date": "2026-11-11",
+          "inception_ref": "5-price-momentum-100|TENB"
         },
         {
           "symbol": "TXG",
           "name": "10x Genomics Inc Ordinary Shares - Class A",
-          "weight": 0.03279665852612322
+          "weight": 0.03279665852612322,
+          "invested_date": "2026-07-02",
+          "inception_ref": "5-price-momentum-100|TXG"
         },
         {
           "symbol": "U",
           "name": "Unity Software Inc Ordinary Shares",
-          "weight": 0.02710805793336977
+          "weight": 0.02710805793336977,
+          "invested_date": "2026-11-11",
+          "inception_ref": "5-price-momentum-100|U"
         },
         {
           "symbol": "VSTS",
           "name": "Vestis Corporation",
-          "weight": 0.025993767402329268
+          "weight": 0.025993767402329268,
+          "invested_date": "2026-07-10",
+          "inception_ref": "5-price-momentum-100|VSTS"
         },
         {
           "symbol": "XERS",
           "name": "Xeris Biopharma Holdings Inc",
-          "weight": 0.026725301916699334
+          "weight": 0.026725301916699334,
+          "invested_date": "2026-12-08",
+          "inception_ref": "5-price-momentum-100|XERS"
         },
         {
           "symbol": "CASH",
@@ -898,22 +1138,26 @@
         {
           "symbol": "BSCX",
           "name": "Invesco Bulletshares 2033 Corporate Bond ETF",
-          "weight": 0.13790418737578441
+          "weight": 0.13790418737578441,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "IGLB",
           "name": "iShares 10+ Year Investment Grade Corporate Bond ETF",
-          "weight": 0.13418682048453914
+          "weight": 0.13418682048453914,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "SCHP",
           "name": "Schwab U.S. TIPS ETF",
-          "weight": 0.21259121610260678
+          "weight": 0.21259121610260678,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "BLV",
           "name": "Vanguard Long-Term Bond Index Fund ETF Shares",
-          "weight": 0.48951664188585436
+          "weight": 0.48951664188585436,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CASH",
@@ -985,32 +1229,38 @@
         {
           "symbol": "ISMD",
           "name": "Inspire Small/Mid Cap ETF",
-          "weight": 0.14243186913033373
+          "weight": 0.14243186913033373,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "ERTH",
           "name": "Invesco MSCI Sustainable Future ETF",
-          "weight": 0.0271887263988751
+          "weight": 0.0271887263988751,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CGW",
           "name": "Invesco S&P Global Water Index ETF",
-          "weight": 0.05449801086866738
+          "weight": 0.05449801086866738,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "PBW",
           "name": "Invesco WilderHill Clean Energy ETF",
-          "weight": 0.02812161535521026
+          "weight": 0.02812161535521026,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "ESML",
           "name": "iShares ESG Aware MSCI USA Small-Cap ETF",
-          "weight": 0.11491228036474772
+          "weight": 0.11491228036474772,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CRBN",
           "name": "iShares Low Carbon Optimized MSCI ACWI ETF",
-          "weight": 0.617479998232737
+          "weight": 0.617479998232737,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CASH",
@@ -1094,42 +1344,50 @@
         {
           "symbol": "ISMD",
           "name": "Inspire Small/Mid Cap ETF",
-          "weight": 0.13076067411220452
+          "weight": 0.13076067411220452,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "ERTH",
           "name": "Invesco MSCI Sustainable Future ETF",
-          "weight": 0.024960819610644596
+          "weight": 0.024960819610644596,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CGW",
           "name": "Invesco S&P Global Water Index ETF",
-          "weight": 0.050032318486534055
+          "weight": 0.050032318486534055,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "PBW",
           "name": "Invesco WilderHill Clean Energy ETF",
-          "weight": 0.02581726549980577
+          "weight": 0.02581726549980577,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "ESML",
           "name": "iShares ESG Aware MSCI USA Small-Cap ETF",
-          "weight": 0.10549610375831939
+          "weight": 0.10549610375831939,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CRBN",
           "name": "iShares Low Carbon Optimized MSCI ACWI ETF",
-          "weight": 0.5668822666774924
+          "weight": 0.5668822666774924,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CORP",
           "name": "PIMCO Investment Grade Corporate Bond Exchange-Traded Fund",
-          "weight": 0.040381072448925824
+          "weight": 0.040381072448925824,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "SCHP",
           "name": "Schwab U.S. TIPS ETF",
-          "weight": 0.030980036324525707
+          "weight": 0.030980036324525707,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CASH",
@@ -1300,27 +1558,37 @@
         {
           "symbol": "BKAG",
           "name": "BNY Mellon Core Bond ETF",
-          "weight": 0.21772893282587472
+          "weight": 0.21772893282587472,
+          "invested_date": "2025-07-17",
+          "inception_ref": "new-bond-etf|BKAG"
         },
         {
           "symbol": "BSCZ",
           "name": "Invesco Bulletshares 2035 Corporate Bond ETF",
-          "weight": 0.10107049432246278
+          "weight": 0.10107049432246278,
+          "invested_date": "2025-07-17",
+          "inception_ref": "new-bond-etf|BSCZ"
         },
         {
           "symbol": "SCHQ",
           "name": "Schwab Long-Term U.S. Treasury ETF",
-          "weight": 0.2944908673662261
+          "weight": 0.2944908673662261,
+          "invested_date": "2025-07-17",
+          "inception_ref": "new-bond-etf|SCHQ"
         },
         {
           "symbol": "SCHP",
           "name": "Schwab U.S. TIPS ETF",
-          "weight": 0.2007072365135942
+          "weight": 0.2007072365135942,
+          "invested_date": "2023-12-12",
+          "inception_ref": "new-bond-etf|SCHP"
         },
         {
           "symbol": "SPHY",
           "name": "State Street\u00ae SPDR\u00ae Portfolio High Yield Bond Index ETF",
-          "weight": 0.16508783307198763
+          "weight": 0.16508783307198763,
+          "invested_date": "2025-07-17",
+          "inception_ref": "new-bond-etf|SPHY"
         },
         {
           "symbol": "CASH",
@@ -1380,52 +1648,62 @@
         {
           "symbol": "GLTR",
           "name": "abrdn Physical Precious Metals Basket Shares ETF",
-          "weight": 0.026887415163904065
+          "weight": 0.026887415163904065,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "BKAG",
           "name": "BNY Mellon Core Bond ETF",
-          "weight": 0.09416388081931093
+          "weight": 0.09416388081931093,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "BKLC",
           "name": "BNY Mellon US Large Cap Core Equity ETF",
-          "weight": 0.28440802329465575
+          "weight": 0.28440802329465575,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "FESM",
           "name": "Fidelity Enhanced Small Cap Core ETF",
-          "weight": 0.09651539407736347
+          "weight": 0.09651539407736347,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "BSCZ",
           "name": "Invesco Bulletshares 2035 Corporate Bond ETF",
-          "weight": 0.04371118646569792
+          "weight": 0.04371118646569792,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "SCHY",
           "name": "Schwab International Dividend Equity ETF",
-          "weight": 0.0792578627468131
+          "weight": 0.0792578627468131,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "SCHQ",
           "name": "Schwab Long-Term U.S. Treasury ETF",
-          "weight": 0.1273173020364462
+          "weight": 0.1273173020364462,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "SCHP",
           "name": "Schwab U.S. TIPS ETF",
-          "weight": 0.08678403662656234
+          "weight": 0.08678403662656234,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "XLP",
           "name": "State Street\u00ae Consumer Staples Select Sector SPDR\u00ae ETF",
-          "weight": 0.07372121397849393
+          "weight": 0.07372121397849393,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "SPHY",
           "name": "State Street\u00ae SPDR\u00ae Portfolio High Yield Bond Index ETF",
-          "weight": 0.07139652789002625
+          "weight": 0.07139652789002625,
+          "invested_date": "2026-01-02"
         },
         {
           "symbol": "CASH",
@@ -1491,27 +1769,37 @@
         {
           "symbol": "GLTR",
           "name": "abrdn Physical Precious Metals Basket Shares ETF",
-          "weight": 0.04263239485999701
+          "weight": 0.04263239485999701,
+          "invested_date": "2019-01-02",
+          "inception_ref": "new-equity-etf|GLTR"
         },
         {
           "symbol": "BKLC",
           "name": "BNY Mellon US Large Cap Core Equity ETF",
-          "weight": 0.49892804602547575
+          "weight": 0.49892804602547575,
+          "invested_date": "2025-07-14",
+          "inception_ref": "new-equity-etf|BKLC"
         },
         {
           "symbol": "FESM",
           "name": "Fidelity Enhanced Small Cap Core ETF",
-          "weight": 0.15114250235747953
+          "weight": 0.15114250235747953,
+          "invested_date": "2025-07-14",
+          "inception_ref": "new-equity-etf|FESM"
         },
         {
           "symbol": "SCHY",
           "name": "Schwab International Dividend Equity ETF",
-          "weight": 0.1391234848225935
+          "weight": 0.1391234848225935,
+          "invested_date": "2025-07-14",
+          "inception_ref": "new-equity-etf|SCHY"
         },
         {
           "symbol": "XLP",
           "name": "State Street\u00ae Consumer Staples Select Sector SPDR\u00ae ETF",
-          "weight": 0.15197566832800652
+          "weight": 0.15197566832800652,
+          "invested_date": "2025-07-14",
+          "inception_ref": "new-equity-etf|XLP"
         },
         {
           "symbol": "CASH",

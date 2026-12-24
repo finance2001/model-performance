@@ -30,6 +30,10 @@ jobs:
 
       - name: Fetch prices
         run: python scripts/update_prices.py
+        env:
+          # Optional private entry prices for since-inception returns (stock models).
+          # Only percentages are written to data/prices.json.
+          INCEPTION_BASIS_JSON: ${{ secrets.INCEPTION_BASIS_JSON }}
 
       - name: Fetch style box returns
         # Non-fatal: if Yahoo rate-limits, keep the last style box numbers and still save prices.
