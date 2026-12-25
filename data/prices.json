@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-24T21:18:49Z",
-  "updated_et_label": "Thu Dec 24, 2026, 4:18 PM ET",
-  "market_state": "POST",
+  "updated_utc": "2026-12-25T14:28:29Z",
+  "updated_et_label": "Fri Dec 25, 2026, 9:28 AM ET",
+  "market_state": "PRE",
   "quotes": {
     "ADT": {
       "price": 10.0,
@@ -79,9 +79,9 @@
       "change_pct": 0.7677989762680443
     },
     "REPYY": {
-      "price": 30.2,
+      "price": 30.06,
       "prev_close": 30.04,
-      "change_pct": 0.5326231691078567
+      "change_pct": 0.06657789613848061
     },
     "RITM": {
       "price": 8.73,
@@ -670,8 +670,8 @@
     },
     "^DJI": {
       "price": 50539.15,
-      "prev_close": 50106.46,
-      "change_pct": 0.863541347762349
+      "prev_close": 50106.5,
+      "change_pct": 0.8634608284354355
     },
     "MSFT": {
       "price": 466.63,
@@ -781,7 +781,7 @@
       "invested_date": "2026-05-05"
     },
     "1-dg-100|REPYY": {
-      "pct": 14.2845,
+      "pct": 13.7547,
       "basis": "entry",
       "invested_date": "2026-05-15"
     },
