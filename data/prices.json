@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-25T21:19:22Z",
-  "updated_et_label": "Fri Dec 25, 2026, 4:19 PM ET",
-  "market_state": "POST",
+  "updated_utc": "2026-12-28T14:26:41Z",
+  "updated_et_label": "Mon Dec 28, 2026, 9:26 AM ET",
+  "market_state": "PRE",
   "quotes": {
     "ADT": {
       "price": 10.0,
@@ -619,9 +619,9 @@
       "change_pct": 0.037091988130565204
     },
     "BSCZ": {
-      "price": 19.495,
+      "price": 19.5,
       "prev_close": 19.49,
-      "change_pct": 0.02565418163161908
+      "change_pct": 0.05130836326321992
     },
     "SCHQ": {
       "price": 29.13,
@@ -665,8 +665,8 @@
     },
     "^IXIC": {
       "price": 25187.15,
-      "prev_close": 25028.963,
-      "change_pct": 0.6320157970587983
+      "prev_close": 25029.0,
+      "change_pct": 0.6318670342402871
     },
     "^DJI": {
       "price": 50539.15,
@@ -1419,7 +1419,7 @@
       "invested_date": "2025-07-17"
     },
     "new-bond-etf|BSCZ": {
-      "pct": -3.8708,
+      "pct": -3.8462,
       "basis": "entry",
       "invested_date": "2025-07-17"
     },
@@ -1463,7 +1463,7 @@
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|BSCZ": {
-      "pct": -1.4917,
+      "pct": -1.4664,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
