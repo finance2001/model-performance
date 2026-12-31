@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-31T19:11:40Z",
-  "updated_et_label": "Thu Dec 31, 2026, 2:11 PM ET",
+  "updated_utc": "2026-12-31T19:20:56Z",
+  "updated_et_label": "Thu Dec 31, 2026, 2:20 PM ET",
   "market_state": "REGULAR",
   "quotes": {
     "ADT": {
-      "price": 9.97,
+      "price": 9.975,
       "prev_close": 9.98,
-      "change_pct": -0.10020040080160107
+      "change_pct": -0.05010020040080944
     },
     "BP": {
-      "price": 44.27,
+      "price": 44.31,
       "prev_close": 44.06,
-      "change_pct": 0.4766227871084904
+      "change_pct": 0.5674080798910577
     },
     "CHCO": {
       "price": 121.82,
@@ -19,39 +19,39 @@
       "change_pct": -0.1229810609166235
     },
     "DINO": {
-      "price": 89.87,
+      "price": 89.82,
       "prev_close": 89.55,
-      "change_pct": 0.35734226689001386
+      "change_pct": 0.3015075376884378
     },
     "EIG": {
-      "price": 39.02,
+      "price": 38.995,
       "prev_close": 39.35,
-      "change_pct": -0.8386277001270604
+      "change_pct": -0.9021601016518525
     },
     "EIX": {
-      "price": 63.78,
+      "price": 63.79,
       "prev_close": 64.27,
-      "change_pct": -0.7624085887661349
+      "change_pct": -0.746849229811727
     },
     "FAST": {
-      "price": 50.855,
+      "price": 50.845,
       "prev_close": 51.85,
-      "change_pct": -1.9189971070395457
+      "change_pct": -1.9382835101253666
     },
     "FBP": {
-      "price": 21.095,
+      "price": 21.11,
       "prev_close": 21.15,
-      "change_pct": -0.2600472813238758
+      "change_pct": -0.1891252955082702
     },
     "HRB": {
-      "price": 46.435,
+      "price": 46.39,
       "prev_close": 47.0,
-      "change_pct": -1.2021276595744634
+      "change_pct": -1.2978723404255308
     },
     "INFY": {
-      "price": 11.845,
+      "price": 11.85,
       "prev_close": 11.84,
-      "change_pct": 0.04222972972973633
+      "change_pct": 0.08445945945945767
     },
     "IPAR": {
       "price": 119.36,
@@ -59,24 +59,24 @@
       "change_pct": -0.6988352745424321
     },
     "NOG": {
-      "price": 20.015,
+      "price": 20.025,
       "prev_close": 19.83,
-      "change_pct": 0.932929904185589
+      "change_pct": 0.9833585476550696
     },
     "NVO": {
-      "price": 39.51,
+      "price": 39.505,
       "prev_close": 39.83,
-      "change_pct": -0.8034145116746179
+      "change_pct": -0.8159678634195224
     },
     "NXST": {
-      "price": 211.26,
+      "price": 210.91,
       "prev_close": 213.4,
-      "change_pct": -1.0028116213683294
+      "change_pct": -1.1668228678538
     },
     "OFG": {
-      "price": 42.505,
+      "price": 42.495,
       "prev_close": 42.66,
-      "change_pct": -0.3633380215658557
+      "change_pct": -0.3867791842475367
     },
     "REPYY": {
       "price": 31.2,
@@ -94,14 +94,14 @@
       "change_pct": 0.0
     },
     "TM": {
-      "price": 221.71,
+      "price": 221.82,
       "prev_close": 222.43,
-      "change_pct": -0.32369734298430913
+      "change_pct": -0.2742435822506018
     },
     "VZ": {
-      "price": 50.885,
+      "price": 50.91,
       "prev_close": 51.23,
-      "change_pct": -0.6734335350380615
+      "change_pct": -0.6246340035135668
     },
     "YUMC": {
       "price": 53.39,
@@ -109,294 +109,294 @@
       "change_pct": -0.16828721017202003
     },
     "ABBV": {
-      "price": 291.035,
+      "price": 291.02,
       "prev_close": 291.99,
-      "change_pct": -0.3270659954107963
+      "change_pct": -0.33220315764239433
     },
     "AMGN": {
-      "price": 469.95,
+      "price": 469.93,
       "prev_close": 472.89,
-      "change_pct": -0.6217090655332103
+      "change_pct": -0.6259383789041806
     },
     "CSCO": {
-      "price": 134.31,
+      "price": 134.37,
       "prev_close": 137.38,
-      "change_pct": -2.2346775367593485
+      "change_pct": -2.1910030572135617
     },
     "EXPE": {
-      "price": 223.88,
+      "price": 223.77,
       "prev_close": 229.95,
-      "change_pct": -2.639704283539897
+      "change_pct": -2.6875407697325415
     },
     "GILD": {
-      "price": 163.545,
+      "price": 163.56,
       "prev_close": 164.59,
-      "change_pct": -0.6349109909472118
+      "change_pct": -0.6257974360532238
     },
     "HAS": {
-      "price": 104.965,
+      "price": 104.905,
       "prev_close": 103.9,
-      "change_pct": 1.0250240615976878
+      "change_pct": 0.9672762271414778
     },
     "HD": {
-      "price": 318.74,
+      "price": 318.726,
       "prev_close": 324.49,
-      "change_pct": -1.7720114641437332
+      "change_pct": -1.7763259268390428
     },
     "KO": {
-      "price": 93.335,
+      "price": 93.34,
       "prev_close": 94.11,
-      "change_pct": -0.8235044097332969
+      "change_pct": -0.8181914780575881
     },
     "LLY": {
-      "price": 1326.63,
+      "price": 1326.13,
       "prev_close": 1339.25,
-      "change_pct": -0.9423184618256406
+      "change_pct": -0.9796527907410782
     },
     "MCD": {
-      "price": 287.34,
+      "price": 287.56,
       "prev_close": 288.72,
-      "change_pct": -0.47797173732337633
+      "change_pct": -0.40177334441674456
     },
     "MO": {
-      "price": 76.53,
+      "price": 76.52,
       "prev_close": 77.26,
-      "change_pct": -0.9448615066010922
+      "change_pct": -0.9578048149107029
     },
     "MPC": {
-      "price": 378.655,
+      "price": 378.79,
       "prev_close": 376.13,
-      "change_pct": 0.6713104511737902
+      "change_pct": 0.7072022970781445
     },
     "MU": {
-      "price": 679.14,
+      "price": 678.97,
       "prev_close": 698.22,
-      "change_pct": -2.7326630574890496
+      "change_pct": -2.7570106843115347
     },
     "NVDA": {
-      "price": 134.36,
+      "price": 134.3,
       "prev_close": 136.67,
-      "change_pct": -1.6902026779834447
+      "change_pct": -1.7341040462427575
     },
     "PM": {
-      "price": 183.764,
+      "price": 183.69,
       "prev_close": 184.48,
-      "change_pct": -0.38811795316564385
+      "change_pct": -0.4282307025151735
     },
     "SNDK": {
-      "price": 83.375,
+      "price": 83.19,
       "prev_close": 85.55,
-      "change_pct": -2.542372881355929
+      "change_pct": -2.7586206896551717
     },
     "STX": {
-      "price": 598.92,
+      "price": 597.76,
       "prev_close": 606.58,
-      "change_pct": -1.2628177651752581
+      "change_pct": -1.4540538758284232
     },
     "TPR": {
-      "price": 132.05,
+      "price": 132.01,
       "prev_close": 132.41,
-      "change_pct": -0.27188278830902896
+      "change_pct": -0.30209198701004886
     },
     "TXN": {
-      "price": 281.82,
+      "price": 281.88,
       "prev_close": 287.08,
-      "change_pct": -1.8322418837954546
+      "change_pct": -1.8113417862616654
     },
     "VLO": {
-      "price": 377.24,
+      "price": 377.355,
       "prev_close": 375.14,
-      "change_pct": 0.5597910113557666
+      "change_pct": 0.5904462334062035
     },
     "BBWI": {
-      "price": 12.94,
+      "price": 12.939,
       "prev_close": 13.21,
-      "change_pct": -2.0439061317184053
+      "change_pct": -2.051476154428469
     },
     "BBY": {
-      "price": 93.305,
+      "price": 93.23,
       "prev_close": 94.11,
-      "change_pct": -0.8553819997874749
+      "change_pct": -0.9350759749229576
     },
     "BMY": {
-      "price": 55.145,
+      "price": 55.155,
       "prev_close": 55.405,
-      "change_pct": -0.46927172637848213
+      "change_pct": -0.451222813825467
     },
     "BX": {
-      "price": 110.965,
+      "price": 110.75,
       "prev_close": 113.42,
-      "change_pct": -2.164521248457061
+      "change_pct": -2.354082172456358
     },
     "CL": {
-      "price": 93.84,
+      "price": 93.815,
       "prev_close": 94.2,
-      "change_pct": -0.3821656050955408
+      "change_pct": -0.4087048832271817
     },
     "CMCSA": {
-      "price": 27.15,
+      "price": 27.16,
       "prev_close": 27.37,
-      "change_pct": -0.8037997807818867
+      "change_pct": -0.7672634271099775
     },
     "DRI": {
-      "price": 244.74,
+      "price": 244.58,
       "prev_close": 248.3,
-      "change_pct": -1.4337494965767226
+      "change_pct": -1.498187676198147
     },
     "GSK": {
-      "price": 48.35,
+      "price": 48.335,
       "prev_close": 48.64,
-      "change_pct": -0.5962171052631561
+      "change_pct": -0.627055921052631
     },
     "HPQ": {
-      "price": 31.665,
+      "price": 31.63,
       "prev_close": 32.01,
-      "change_pct": -1.0777881911902496
+      "change_pct": -1.1871290221805655
     },
     "IBM": {
-      "price": 278.63,
+      "price": 278.87,
       "prev_close": 285.59,
-      "change_pct": -2.4370601211526943
+      "change_pct": -2.353023565250874
     },
     "ITW": {
-      "price": 271.98,
+      "price": 271.78,
       "prev_close": 275.08,
-      "change_pct": -1.1269448887596212
+      "change_pct": -1.1996510106150982
     },
     "KMB": {
-      "price": 99.02,
+      "price": 98.985,
       "prev_close": 99.76,
-      "change_pct": -0.7417802726543796
+      "change_pct": -0.7768644747393801
     },
     "LMT": {
-      "price": 627.365,
+      "price": 627.405,
       "prev_close": 634.31,
-      "change_pct": -1.0948905109488951
+      "change_pct": -1.088584446091024
     },
     "MDT": {
-      "price": 92.31,
+      "price": 92.3,
       "prev_close": 92.99,
-      "change_pct": -0.7312614259597727
+      "change_pct": -0.7420152704591868
     },
     "PAYX": {
-      "price": 113.98,
+      "price": 113.925,
       "prev_close": 114.3,
-      "change_pct": -0.2799650043744472
+      "change_pct": -0.32808398950131235
     },
     "PEP": {
-      "price": 139.05,
+      "price": 139.0,
       "prev_close": 138.78,
-      "change_pct": 0.19455252918288676
+      "change_pct": 0.1585242830379009
     },
     "PG": {
-      "price": 172.34,
+      "price": 172.35,
       "prev_close": 173.85,
-      "change_pct": -0.8685648547598451
+      "change_pct": -0.8628127696289906
     },
     "SBUX": {
-      "price": 105.12,
+      "price": 105.065,
       "prev_close": 107.37,
-      "change_pct": -2.0955574182732604
+      "change_pct": -2.146782155164391
     },
     "SCCO": {
-      "price": 147.16,
+      "price": 146.75,
       "prev_close": 139.6,
-      "change_pct": 5.41547277936963
+      "change_pct": 5.121776504297999
     },
     "SHEL": {
-      "price": 99.07,
+      "price": 99.11,
       "prev_close": 98.8,
-      "change_pct": 0.2732793522267166
+      "change_pct": 0.3137651821862371
     },
     "SMG": {
-      "price": 49.01,
+      "price": 49.02,
       "prev_close": 49.48,
-      "change_pct": -0.9498787388843956
+      "change_pct": -0.9296685529506746
     },
     "TRGP": {
-      "price": 310.8,
+      "price": 310.89,
       "prev_close": 318.68,
-      "change_pct": -2.4726998870340138
+      "change_pct": -2.444458390862313
     },
     "TROW": {
-      "price": 91.67,
+      "price": 91.6,
       "prev_close": 92.6,
-      "change_pct": -1.0043196544276378
+      "change_pct": -1.0799136069114472
     },
     "UNP": {
-      "price": 288.32,
+      "price": 288.495,
       "prev_close": 291.18,
-      "change_pct": -0.9822103166426313
+      "change_pct": -0.9221100350298791
     },
     "ADPT": {
-      "price": 30.875,
+      "price": 30.86,
       "prev_close": 31.48,
-      "change_pct": -1.9218551461245248
+      "change_pct": -1.9695044472681098
     },
     "AMC": {
-      "price": 3.61,
+      "price": 3.59,
       "prev_close": 3.73,
-      "change_pct": -3.2171581769437028
+      "change_pct": -3.7533512064343197
     },
     "APPN": {
-      "price": 57.5,
+      "price": 57.39,
       "prev_close": 58.58,
-      "change_pct": -1.8436326391259787
+      "change_pct": -2.031410037555476
     },
     "ARDT": {
-      "price": 17.865,
+      "price": 17.87,
       "prev_close": 18.24,
-      "change_pct": -2.055921052631579
+      "change_pct": -2.0285087719298107
     },
     "ATRC": {
-      "price": 58.655,
+      "price": 58.685,
       "prev_close": 60.45,
-      "change_pct": -2.9693961952026493
+      "change_pct": -2.919768403639372
     },
     "AZTA": {
-      "price": 48.76,
+      "price": 48.705,
       "prev_close": 49.85,
-      "change_pct": -2.1865596790371185
+      "change_pct": -2.2968906720160542
     },
     "BB": {
-      "price": 14.31,
+      "price": 14.305,
       "prev_close": 14.46,
-      "change_pct": -1.0373443983402513
+      "change_pct": -1.0719225449515983
     },
     "CAKE": {
-      "price": 91.465,
+      "price": 91.32,
       "prev_close": 94.27,
-      "change_pct": -2.97549591598599
+      "change_pct": -3.1293094303596085
     },
     "CBRL": {
-      "price": 61.51,
+      "price": 61.36,
       "prev_close": 63.84,
-      "change_pct": -3.6497493734335924
+      "change_pct": -3.8847117794486277
     },
     "CDNA": {
-      "price": 79.51,
+      "price": 79.575,
       "prev_close": 81.195,
-      "change_pct": -2.0752509390972205
+      "change_pct": -1.9951967485682498
     },
     "CRCT": {
-      "price": 10.14,
+      "price": 10.145,
       "prev_close": 10.37,
-      "change_pct": -2.2179363548698037
+      "change_pct": -2.1697203471552524
     },
     "ECPG": {
-      "price": 96.86,
+      "price": 96.88,
       "prev_close": 97.02,
-      "change_pct": -0.16491445062873283
+      "change_pct": -0.14430014430014487
     },
     "ETON": {
-      "price": 63.535,
+      "price": 63.54,
       "prev_close": 62.43,
-      "change_pct": 1.769982380265893
+      "change_pct": 1.7779913503123488
     },
     "FOSL": {
-      "price": 7.205,
+      "price": 7.17,
       "prev_close": 7.5,
-      "change_pct": -3.9333333333333322
+      "change_pct": -4.400000000000001
     },
     "FTK": {
       "price": 24.37,
@@ -409,24 +409,24 @@
       "change_pct": 4.41676104190261
     },
     "GKOS": {
-      "price": 270.71,
+      "price": 270.9,
       "prev_close": 274.43,
-      "change_pct": -1.3555369310935492
+      "change_pct": -1.2863025179462995
     },
     "GRAL": {
-      "price": 83.05,
+      "price": 82.893,
       "prev_close": 84.41,
-      "change_pct": -1.6111835090629065
+      "change_pct": -1.7971804288591349
     },
     "GTN": {
-      "price": 8.21,
+      "price": 8.205,
       "prev_close": 8.2,
-      "change_pct": 0.1219512195122142
+      "change_pct": 0.0609756097561071
     },
     "HPE": {
-      "price": 48.44,
+      "price": 48.46,
       "prev_close": 49.44,
-      "change_pct": -2.022653721682848
+      "change_pct": -1.9822006472491847
     },
     "IBTA": {
       "price": 54.89,
@@ -434,19 +434,19 @@
       "change_pct": -0.5255527364987298
     },
     "IOVA": {
-      "price": 5.935,
+      "price": 5.93,
       "prev_close": 6.07,
-      "change_pct": -2.2240527182866665
+      "change_pct": -2.3064250411861704
     },
     "KNSA": {
-      "price": 100.675,
+      "price": 99.3,
       "prev_close": 103.72,
-      "change_pct": -2.935788661781722
+      "change_pct": -4.261473197069034
     },
     "KSS": {
-      "price": 21.98,
+      "price": 21.95,
       "prev_close": 22.17,
-      "change_pct": -0.8570139828597261
+      "change_pct": -0.9923319801533712
     },
     "LIND": {
       "price": 40.385,
@@ -454,79 +454,79 @@
       "change_pct": 0.012382367508656395
     },
     "MRNA": {
-      "price": 251.1,
+      "price": 252.155,
       "prev_close": 259.88,
-      "change_pct": -3.3784823764814536
+      "change_pct": -2.97252578112975
     },
     "NAVN": {
-      "price": 31.705,
+      "price": 31.685,
       "prev_close": 32.0,
-      "change_pct": -0.9218750000000053
+      "change_pct": -0.984375000000004
     },
     "OSCR": {
-      "price": 23.975,
+      "price": 24.015,
       "prev_close": 24.38,
-      "change_pct": -1.6611977030352651
+      "change_pct": -1.497128794093513
     },
     "P": {
-      "price": 136.085,
+      "price": 136.115,
       "prev_close": 139.17,
-      "change_pct": -2.2167133721347847
+      "change_pct": -2.195157002227476
     },
     "PAYC": {
-      "price": 248.86,
+      "price": 247.52,
       "prev_close": 253.87,
-      "change_pct": -1.973450978847438
+      "change_pct": -2.501280182770707
     },
     "PRCH": {
-      "price": 23.545,
+      "price": 23.52,
       "prev_close": 23.82,
-      "change_pct": -1.1544920235096499
+      "change_pct": -1.2594458438287184
     },
     "QMCO": {
-      "price": 22.785,
+      "price": 22.8,
       "prev_close": 22.96,
-      "change_pct": -0.7621951219512226
+      "change_pct": -0.6968641114982584
     },
     "REPL": {
-      "price": 23.15,
+      "price": 23.12,
       "prev_close": 22.85,
-      "change_pct": 1.3129102844638825
+      "change_pct": 1.1816192560175034
     },
     "SDGR": {
-      "price": 23.86,
+      "price": 23.85,
       "prev_close": 24.37,
-      "change_pct": -2.0927369716865063
+      "change_pct": -2.1337710299548607
     },
     "SG": {
-      "price": 12.87,
+      "price": 12.85,
       "prev_close": 13.08,
-      "change_pct": -1.6055045871559699
+      "change_pct": -1.7584097859327248
     },
     "TENB": {
-      "price": 61.45,
+      "price": 61.29,
       "prev_close": 62.28,
-      "change_pct": -1.3326910725754628
+      "change_pct": -1.5895953757225463
     },
     "TXG": {
-      "price": 70.475,
+      "price": 70.4,
       "prev_close": 71.94,
-      "change_pct": -2.0364192382541053
+      "change_pct": -2.140672782874607
     },
     "U": {
-      "price": 52.43,
+      "price": 52.435,
       "prev_close": 53.2,
-      "change_pct": -1.4473684210526372
+      "change_pct": -1.437969924812031
     },
     "VSTS": {
-      "price": 16.06,
+      "price": 16.08,
       "prev_close": 16.39,
-      "change_pct": -2.0134228187919576
+      "change_pct": -1.8913971934106302
     },
     "XERS": {
-      "price": 20.95,
+      "price": 20.944,
       "prev_close": 20.81,
-      "change_pct": 0.672753483901973
+      "change_pct": 0.6439211917347446
     },
     "BSCX": {
       "price": 20.055,
@@ -534,29 +534,29 @@
       "change_pct": -0.76694705591292
     },
     "IGLB": {
-      "price": 45.26,
+      "price": 45.255,
       "prev_close": 45.94,
-      "change_pct": -1.4801915542011312
+      "change_pct": -1.491075315629071
     },
     "SCHP": {
-      "price": 24.835,
+      "price": 24.833,
       "prev_close": 24.98,
-      "change_pct": -0.580464371497196
+      "change_pct": -0.5884707766213051
     },
     "BLV": {
-      "price": 62.595,
+      "price": 62.585,
       "prev_close": 63.54,
-      "change_pct": -1.4872521246458927
+      "change_pct": -1.5029902423670103
     },
     "ISMD": {
-      "price": 42.865,
+      "price": 42.83,
       "prev_close": 43.46,
-      "change_pct": -1.3690750115048294
+      "change_pct": -1.4496088357110046
     },
     "ERTH": {
-      "price": 37.801,
+      "price": 37.79,
       "prev_close": 38.05,
-      "change_pct": -0.6544021024967024
+      "change_pct": -0.6833114323258819
     },
     "CGW": {
       "price": 59.39,
@@ -564,54 +564,54 @@
       "change_pct": -0.768588137009191
     },
     "PBW": {
-      "price": 21.565,
+      "price": 21.55,
       "prev_close": 22.01,
-      "change_pct": -2.021808268968652
+      "change_pct": -2.0899591094956875
     },
     "ESML": {
-      "price": 50.78,
+      "price": 50.73,
       "prev_close": 51.42,
-      "change_pct": -1.2446518864255165
+      "change_pct": -1.341890315052518
     },
     "CRBN": {
-      "price": 238.49,
+      "price": 238.72,
       "prev_close": 241.07,
-      "change_pct": -1.0702285643174114
+      "change_pct": -0.9748205915294289
     },
     "CORP": {
-      "price": 91.31,
+      "price": 91.32,
       "prev_close": 92.08,
-      "change_pct": -0.8362293657688922
+      "change_pct": -0.8253692441355398
     },
     "GOOG": {
-      "price": 276.2,
+      "price": 276.151,
       "prev_close": 278.39,
-      "change_pct": -0.7866661877222594
+      "change_pct": -0.8042673946621559
     },
     "AMZN": {
-      "price": 269.29,
+      "price": 269.26,
       "prev_close": 271.84,
-      "change_pct": -0.9380517951736149
+      "change_pct": -0.9490876986462566
     },
     "AAPL": {
-      "price": 336.67,
+      "price": 336.84,
       "prev_close": 339.98,
-      "change_pct": -0.9735866815695047
+      "change_pct": -0.9235837402200255
     },
     "META": {
-      "price": 697.16,
+      "price": 697.145,
       "prev_close": 705.19,
-      "change_pct": -1.138700208454471
+      "change_pct": -1.140827294771632
     },
     "NFLX": {
-      "price": 61.93,
+      "price": 61.95,
       "prev_close": 62.28,
-      "change_pct": -0.5619781631342348
+      "change_pct": -0.5298651252408451
     },
     "TSLA": {
-      "price": 387.78,
+      "price": 387.69,
       "prev_close": 387.54,
-      "change_pct": 0.06192909119057446
+      "change_pct": 0.03870568199411086
     },
     "BKAG": {
       "price": 39.92,
@@ -619,69 +619,69 @@
       "change_pct": -0.7582349285270347
     },
     "BSCZ": {
-      "price": 19.25,
+      "price": 19.24,
       "prev_close": 19.45,
-      "change_pct": -1.028277634961436
+      "change_pct": -1.079691516709516
     },
     "SCHQ": {
-      "price": 28.535,
+      "price": 28.545,
       "prev_close": 28.97,
-      "change_pct": -1.5015533310320979
+      "change_pct": -1.467034863652044
     },
     "SPHY": {
-      "price": 22.005,
+      "price": 21.995,
       "prev_close": 22.14,
-      "change_pct": -0.6097560975609827
+      "change_pct": -0.6549232158988237
     },
     "GLTR": {
-      "price": 15.03,
+      "price": 15.011,
       "prev_close": 14.6,
-      "change_pct": 2.945205479452053
+      "change_pct": 2.815068493150682
     },
     "BKLC": {
-      "price": 46.15,
+      "price": 46.135,
       "prev_close": 46.66,
-      "change_pct": -1.0930132876125118
+      "change_pct": -1.1251607372481753
     },
     "FESM": {
-      "price": 42.59,
+      "price": 42.57,
       "prev_close": 43.15,
-      "change_pct": -1.2977983777520166
+      "change_pct": -1.3441483198145965
     },
     "SCHY": {
-      "price": 31.998,
+      "price": 31.99,
       "prev_close": 32.13,
-      "change_pct": -0.4108309990662976
+      "change_pct": -0.43572984749456617
     },
     "XLP": {
-      "price": 87.705,
+      "price": 87.72,
       "prev_close": 88.1,
-      "change_pct": -0.4483541430192918
+      "change_pct": -0.43132803632235583
     },
     "^GSPC": {
-      "price": 7245.39,
+      "price": 7244.95,
       "prev_close": 7331.44,
-      "change_pct": -1.1737121220387712
+      "change_pct": -1.1797136715297374
     },
     "^IXIC": {
-      "price": 24401.047,
+      "price": 24401.611,
       "prev_close": 24729.818,
-      "change_pct": -1.3294517573885933
+      "change_pct": -1.3271711097914207
     },
     "^DJI": {
-      "price": 49415.32,
+      "price": 49412.23,
       "prev_close": 49962.51,
-      "change_pct": -1.095201181846153
+      "change_pct": -1.1013858190871493
     },
     "MSFT": {
-      "price": 455.51,
+      "price": 455.45,
       "prev_close": 462.17,
-      "change_pct": -1.4410281930891284
+      "change_pct": -1.4540104290629048
     },
     "GOOGL": {
-      "price": 279.55,
+      "price": 279.5,
       "prev_close": 282.05,
-      "change_pct": -0.8863676653075695
+      "change_pct": -0.9040950186137251
     }
   },
   "index_ytd": {
@@ -689,29 +689,29 @@
     "indexes": [
       {
         "symbol": "^GSPC",
-        "ytd_pct": 5.8416,
+        "ytd_pct": 5.8352,
         "base_date": "2025-12-31"
       },
       {
         "symbol": "^IXIC",
-        "ytd_pct": 4.9869,
+        "ytd_pct": 4.9893,
         "base_date": "2025-12-31"
       },
       {
         "symbol": "^DJI",
-        "ytd_pct": 2.813,
+        "ytd_pct": 2.8066,
         "base_date": "2025-12-31"
       }
     ]
   },
   "since_inception": {
     "1-dg-100|ADT": {
-      "pct": 1.0387,
+      "pct": 1.0894,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "1-dg-100|BP": {
-      "pct": -2.6926,
+      "pct": -2.6047,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
@@ -721,37 +721,37 @@
       "invested_date": "2022-02-28"
     },
     "1-dg-100|DINO": {
-      "pct": 75.3046,
+      "pct": 75.207,
       "basis": "entry",
       "invested_date": "2026-02-18"
     },
     "1-dg-100|EIG": {
-      "pct": -11.069,
+      "pct": -11.126,
       "basis": "entry",
       "invested_date": "2022-02-28"
     },
     "1-dg-100|EIX": {
-      "pct": 4.8754,
+      "pct": 4.8919,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "1-dg-100|FAST": {
-      "pct": 72.7924,
+      "pct": 72.7584,
       "basis": "entry",
       "invested_date": "2022-02-28"
     },
     "1-dg-100|FBP": {
-      "pct": -6.0351,
+      "pct": -5.9683,
       "basis": "entry",
       "invested_date": "2026-02-18"
     },
     "1-dg-100|HRB": {
-      "pct": 16.5595,
+      "pct": 16.4466,
       "basis": "entry",
       "invested_date": "2026-06-01"
     },
     "1-dg-100|INFY": {
-      "pct": -39.8417,
+      "pct": -39.8163,
       "basis": "entry",
       "invested_date": "2022-02-28"
     },
@@ -761,22 +761,22 @@
       "invested_date": "2025-07-01"
     },
     "1-dg-100|NOG": {
-      "pct": 4.1873,
+      "pct": 4.2393,
       "basis": "entry",
       "invested_date": "2026-07-08"
     },
     "1-dg-100|NVO": {
-      "pct": -43.452,
+      "pct": -43.4591,
       "basis": "entry",
       "invested_date": "2025-07-01"
     },
     "1-dg-100|NXST": {
-      "pct": 13.073,
+      "pct": 12.8857,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "1-dg-100|OFG": {
-      "pct": -7.1483,
+      "pct": -7.1701,
       "basis": "entry",
       "invested_date": "2026-05-05"
     },
@@ -791,12 +791,12 @@
       "invested_date": "2026-11-05"
     },
     "1-dg-100|TM": {
-      "pct": 0.8942,
+      "pct": 0.9443,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "1-dg-100|VZ": {
-      "pct": 22.4118,
+      "pct": 22.4719,
       "basis": "entry",
       "invested_date": "2024-06-07"
     },
@@ -806,372 +806,372 @@
       "invested_date": "2026-11-05"
     },
     "3-lciag-100|ABBV": {
-      "pct": 40.0217,
+      "pct": 40.0144,
       "basis": "entry",
       "invested_date": "2026-05-13"
     },
     "3-lciag-100|AMGN": {
-      "pct": 57.6227,
+      "pct": 57.616,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|CSCO": {
-      "pct": 125.8457,
+      "pct": 125.9466,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|EXPE": {
-      "pct": -14.8876,
+      "pct": -14.9294,
       "basis": "entry",
       "invested_date": "2025-12-08"
     },
     "3-lciag-100|GILD": {
-      "pct": 0.879,
+      "pct": 0.8882,
       "basis": "entry",
       "invested_date": "2026-12-23"
     },
     "3-lciag-100|HAS": {
-      "pct": -12.3978,
+      "pct": -12.4478,
       "basis": "entry",
       "invested_date": "2026-11-06"
     },
     "3-lciag-100|HD": {
-      "pct": -11.5173,
+      "pct": -11.5212,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|KO": {
-      "pct": 31.7974,
+      "pct": 31.8045,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|LLY": {
-      "pct": 59.0019,
+      "pct": 58.942,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|MCD": {
-      "pct": 3.5517,
+      "pct": 3.631,
       "basis": "entry",
       "invested_date": "2026-11-06"
     },
     "3-lciag-100|MO": {
-      "pct": 30.276,
+      "pct": 30.259,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|MPC": {
-      "pct": 22.0754,
+      "pct": 22.1189,
       "basis": "entry",
       "invested_date": "2026-07-24"
     },
     "3-lciag-100|MU": {
-      "pct": -39.1572,
+      "pct": -39.1724,
       "basis": "entry",
       "invested_date": "2026-06-29"
     },
     "3-lciag-100|NVDA": {
-      "pct": 15.2716,
+      "pct": 15.2201,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|PM": {
-      "pct": 14.8893,
+      "pct": 14.843,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|SNDK": {
-      "pct": -54.1644,
+      "pct": -54.2661,
       "basis": "entry",
       "invested_date": "2026-05-13"
     },
     "3-lciag-100|STX": {
-      "pct": -25.7277,
+      "pct": -25.8715,
       "basis": "entry",
       "invested_date": "2026-07-02"
     },
     "3-lciag-100|TPR": {
-      "pct": 81.7746,
+      "pct": 81.7196,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
     "3-lciag-100|TXN": {
-      "pct": -8.4197,
+      "pct": -8.4002,
       "basis": "entry",
       "invested_date": "2026-05-13"
     },
     "3-lciag-100|VLO": {
-      "pct": 10.4162,
+      "pct": 10.4498,
       "basis": "entry",
       "invested_date": "2026-08-13"
     },
     "4-income-100|ABBV": {
-      "pct": 38.7347,
+      "pct": 38.7275,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|AMGN": {
-      "pct": 67.1785,
+      "pct": 67.1714,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|BBWI": {
-      "pct": -39.1661,
+      "pct": -39.1708,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|BBY": {
-      "pct": 21.136,
+      "pct": 21.0386,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|BMY": {
-      "pct": 16.8891,
+      "pct": 16.9103,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|BP": {
-      "pct": 28.512,
+      "pct": 28.6281,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|BX": {
-      "pct": -23.7552,
+      "pct": -23.903,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|CL": {
-      "pct": 11.4095,
+      "pct": 11.3798,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|CMCSA": {
-      "pct": -14.7015,
+      "pct": -14.6701,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|CSCO": {
-      "pct": 99.545,
+      "pct": 99.6341,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|DRI": {
-      "pct": 16.4624,
+      "pct": 16.3863,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|GSK": {
-      "pct": -3.7811,
+      "pct": -3.8109,
       "basis": "entry",
       "invested_date": "2026-11-06"
     },
     "4-income-100|HAS": {
-      "pct": 34.0462,
+      "pct": 33.9695,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|HD": {
-      "pct": -6.3503,
+      "pct": -6.3545,
       "basis": "entry",
       "invested_date": "2026-07-17"
     },
     "4-income-100|HPQ": {
-      "pct": 8.3861,
+      "pct": 8.2663,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|HRB": {
-      "pct": -9.9399,
+      "pct": -10.0272,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|IBM": {
-      "pct": 8.4923,
+      "pct": 8.5858,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|INFY": {
-      "pct": -22.3392,
+      "pct": -22.3064,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|ITW": {
-      "pct": 3.9639,
+      "pct": 3.8875,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|KMB": {
-      "pct": -24.0761,
+      "pct": -24.1029,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|KO": {
-      "pct": 37.7897,
+      "pct": 37.7971,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|LMT": {
-      "pct": 38.0098,
+      "pct": 38.0186,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|MCD": {
-      "pct": -7.2114,
+      "pct": -7.1404,
       "basis": "entry",
       "invested_date": "2025-12-09"
     },
     "4-income-100|MDT": {
-      "pct": -1.4216,
+      "pct": -1.4322,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|MO": {
-      "pct": 16.4663,
+      "pct": 16.4511,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|NVO": {
-      "pct": -17.6251,
+      "pct": -17.6355,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|PAYX": {
-      "pct": -10.2613,
+      "pct": -10.3046,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|PEP": {
-      "pct": -2.7962,
+      "pct": -2.8312,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|PG": {
-      "pct": 8.3642,
+      "pct": 8.3704,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|PM": {
-      "pct": 13.1621,
+      "pct": 13.1166,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|SBUX": {
-      "pct": 0.0762,
+      "pct": 0.0238,
       "basis": "entry",
       "invested_date": "2026-11-06"
     },
     "4-income-100|SCCO": {
-      "pct": 51.5247,
+      "pct": 51.1025,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|SHEL": {
-      "pct": 5.9814,
+      "pct": 6.0242,
       "basis": "entry",
       "invested_date": "2026-12-18"
     },
     "4-income-100|SMG": {
-      "pct": -19.54,
+      "pct": -19.5235,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|TM": {
-      "pct": 3.0184,
+      "pct": 3.0695,
       "basis": "entry",
       "invested_date": "2026-11-06"
     },
     "4-income-100|TRGP": {
-      "pct": 91.8628,
+      "pct": 91.9184,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|TROW": {
-      "pct": -15.4454,
+      "pct": -15.51,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|TXN": {
-      "pct": 52.2333,
+      "pct": 52.2657,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|UNP": {
-      "pct": 32.4133,
+      "pct": 32.4937,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "4-income-100|VZ": {
-      "pct": 16.7439,
+      "pct": 16.8013,
       "basis": "entry",
       "invested_date": "2025-09-09"
     },
     "5-price-momentum-100|ADPT": {
-      "pct": 1.5291,
+      "pct": 1.4798,
       "basis": "entry",
       "invested_date": "2026-11-11"
     },
     "5-price-momentum-100|AMC": {
-      "pct": 19.4655,
+      "pct": 18.8036,
       "basis": "entry",
       "invested_date": "2026-10-27"
     },
     "5-price-momentum-100|APPN": {
-      "pct": -0.2429,
+      "pct": -0.4337,
       "basis": "entry",
       "invested_date": "2026-12-02"
     },
     "5-price-momentum-100|ARDT": {
-      "pct": -0.529,
+      "pct": -0.5011,
       "basis": "entry",
       "invested_date": "2026-12-21"
     },
     "5-price-momentum-100|ATRC": {
-      "pct": -7.3015,
+      "pct": -7.254,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|AZTA": {
-      "pct": -3.9401,
+      "pct": -4.0485,
       "basis": "entry",
       "invested_date": "2026-12-22"
     },
     "5-price-momentum-100|BB": {
-      "pct": 40.9971,
+      "pct": 40.9479,
       "basis": "entry",
       "invested_date": "2026-07-10"
     },
     "5-price-momentum-100|CAKE": {
-      "pct": -7.2659,
+      "pct": -7.4129,
       "basis": "entry",
       "invested_date": "2026-07-30"
     },
     "5-price-momentum-100|CBRL": {
-      "pct": -9.9563,
+      "pct": -10.1759,
       "basis": "entry",
       "invested_date": "2026-10-27"
     },
     "5-price-momentum-100|CDNA": {
-      "pct": 0.0377,
+      "pct": 0.1195,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|CRCT": {
-      "pct": 15.887,
+      "pct": 15.9441,
       "basis": "entry",
       "invested_date": "2026-11-25"
     },
     "5-price-momentum-100|ECPG": {
-      "pct": -13.3786,
+      "pct": -13.3608,
       "basis": "entry",
       "invested_date": "2026-11-11"
     },
     "5-price-momentum-100|ETON": {
-      "pct": -5.6715,
+      "pct": -5.6641,
       "basis": "entry",
       "invested_date": "2026-12-02"
     },
     "5-price-momentum-100|FOSL": {
-      "pct": -27.5151,
+      "pct": -27.8672,
       "basis": "entry",
       "invested_date": "2026-12-02"
     },
@@ -1186,22 +1186,22 @@
       "invested_date": "2026-11-11"
     },
     "5-price-momentum-100|GKOS": {
-      "pct": 15.8341,
+      "pct": 15.9154,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|GRAL": {
-      "pct": -33.1886,
+      "pct": -33.3149,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|GTN": {
-      "pct": 17.6234,
+      "pct": 17.5518,
       "basis": "entry",
       "invested_date": "2026-12-08"
     },
     "5-price-momentum-100|HPE": {
-      "pct": 2.0902,
+      "pct": 2.1324,
       "basis": "entry",
       "invested_date": "2026-07-16"
     },
@@ -1211,17 +1211,17 @@
       "invested_date": "2026-12-02"
     },
     "5-price-momentum-100|IOVA": {
-      "pct": -57.9525,
+      "pct": -57.988,
       "basis": "entry",
       "invested_date": "2026-10-05"
     },
     "5-price-momentum-100|KNSA": {
-      "pct": 8.9674,
+      "pct": 7.4792,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|KSS": {
-      "pct": -17.5389,
+      "pct": -17.6515,
       "basis": "entry",
       "invested_date": "2026-12-02"
     },
@@ -1231,77 +1231,77 @@
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|MRNA": {
-      "pct": 1.9033,
+      "pct": 2.3315,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|NAVN": {
-      "pct": -0.1575,
+      "pct": -0.2204,
       "basis": "entry",
       "invested_date": "2026-12-15"
     },
     "5-price-momentum-100|OSCR": {
-      "pct": -24.1021,
+      "pct": -23.9755,
       "basis": "entry",
       "invested_date": "2026-07-10"
     },
     "5-price-momentum-100|P": {
-      "pct": -3.5987,
+      "pct": -3.5774,
       "basis": "entry",
       "invested_date": "2026-10-05"
     },
     "5-price-momentum-100|PAYC": {
-      "pct": -4.5277,
+      "pct": -5.0418,
       "basis": "entry",
       "invested_date": "2026-10-27"
     },
     "5-price-momentum-100|PRCH": {
-      "pct": 14.1853,
+      "pct": 14.064,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|QMCO": {
-      "pct": 39.3444,
+      "pct": 39.4361,
       "basis": "entry",
       "invested_date": "2026-09-04"
     },
     "5-price-momentum-100|REPL": {
-      "pct": -9.6938,
+      "pct": -9.8108,
       "basis": "entry",
       "invested_date": "2026-12-02"
     },
     "5-price-momentum-100|SDGR": {
-      "pct": -19.3374,
+      "pct": -19.3712,
       "basis": "entry",
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|SG": {
-      "pct": 4.5067,
+      "pct": 4.3443,
       "basis": "entry",
       "invested_date": "2026-12-21"
     },
     "5-price-momentum-100|TENB": {
-      "pct": 44.4862,
+      "pct": 44.11,
       "basis": "entry",
       "invested_date": "2026-11-11"
     },
     "5-price-momentum-100|TXG": {
-      "pct": 63.3744,
+      "pct": 63.2006,
       "basis": "entry",
       "invested_date": "2026-07-02"
     },
     "5-price-momentum-100|U": {
-      "pct": 4.4422,
+      "pct": 4.4522,
       "basis": "entry",
       "invested_date": "2026-11-11"
     },
     "5-price-momentum-100|VSTS": {
-      "pct": 13.5183,
+      "pct": 13.6597,
       "basis": "entry",
       "invested_date": "2026-07-10"
     },
     "5-price-momentum-100|XERS": {
-      "pct": 13.121,
+      "pct": 13.0886,
       "basis": "entry",
       "invested_date": "2026-12-08"
     },
@@ -1312,31 +1312,31 @@
       "invested_date": "2026-01-02"
     },
     "6-fi-100|IGLB": {
-      "pct": -5.1038,
+      "pct": -5.1142,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "6-fi-100|SCHP": {
-      "pct": -1.3332,
+      "pct": -1.3412,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "6-fi-100|BLV": {
-      "pct": -5.63,
+      "pct": -5.6451,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "7-esg-100|ISMD": {
-      "pct": 11.4318,
+      "pct": 11.3408,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "7-esg-100|ERTH": {
-      "pct": -19.9868,
+      "pct": -20.0101,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1348,31 +1348,31 @@
       "invested_date": "2026-01-02"
     },
     "7-esg-100|PBW": {
-      "pct": -31.2553,
+      "pct": -31.3031,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "7-esg-100|ESML": {
-      "pct": 10.3598,
+      "pct": 10.2511,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "7-esg-100|CRBN": {
-      "pct": 4.5163,
+      "pct": 4.6171,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|ISMD": {
-      "pct": 11.4318,
+      "pct": 11.3408,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|ERTH": {
-      "pct": -19.9868,
+      "pct": -20.0101,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1384,31 +1384,31 @@
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|PBW": {
-      "pct": -31.2553,
+      "pct": -31.3031,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|ESML": {
-      "pct": 10.3598,
+      "pct": 10.2511,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|CRBN": {
-      "pct": 4.5163,
+      "pct": 4.6171,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|CORP": {
-      "pct": -2.2837,
+      "pct": -2.273,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|SCHP": {
-      "pct": -1.3332,
+      "pct": -1.3412,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1419,27 +1419,27 @@
       "invested_date": "2025-07-17"
     },
     "new-bond-etf|BSCZ": {
-      "pct": -5.0789,
+      "pct": -5.1282,
       "basis": "entry",
       "invested_date": "2025-07-17"
     },
     "new-bond-etf|SCHQ": {
-      "pct": -7.6452,
+      "pct": -7.6128,
       "basis": "entry",
       "invested_date": "2025-07-17"
     },
     "new-bond-etf|SCHP": {
-      "pct": -2.9267,
+      "pct": -2.9345,
       "basis": "entry",
       "invested_date": "2023-12-12"
     },
     "new-bond-etf|SPHY": {
-      "pct": -6.8372,
+      "pct": -6.8795,
       "basis": "entry",
       "invested_date": "2025-07-17"
     },
     "new-balanced-etf|GLTR": {
-      "pct": -27.723,
+      "pct": -27.8144,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1451,75 +1451,75 @@
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|BKLC": {
-      "pct": 6.9078,
+      "pct": 6.873,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|FESM": {
-      "pct": 12.7052,
+      "pct": 12.6522,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|BSCZ": {
-      "pct": -2.7297,
+      "pct": -2.7802,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SCHY": {
-      "pct": 10.556,
+      "pct": 10.5283,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SCHQ": {
-      "pct": -5.3812,
+      "pct": -5.348,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SCHP": {
-      "pct": -1.3332,
+      "pct": -1.3412,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|XLP": {
-      "pct": 16.2277,
+      "pct": 16.2476,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|SPHY": {
-      "pct": -0.133,
+      "pct": -0.1784,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
     },
     "new-equity-etf|GLTR": {
-      "pct": 52.0063,
+      "pct": 51.8141,
       "basis": "entry",
       "invested_date": "2019-01-02"
     },
     "new-equity-etf|BKLC": {
-      "pct": 15.5351,
+      "pct": 15.4975,
       "basis": "entry",
       "invested_date": "2025-07-14"
     },
     "new-equity-etf|FESM": {
-      "pct": 30.0098,
+      "pct": 29.9487,
       "basis": "entry",
       "invested_date": "2025-07-14"
     },
     "new-equity-etf|SCHY": {
-      "pct": 16.6554,
+      "pct": 16.6262,
       "basis": "entry",
       "invested_date": "2025-07-14"
     },
     "new-equity-etf|XLP": {
-      "pct": 8.7106,
+      "pct": 8.7291,
       "basis": "entry",
       "invested_date": "2025-07-14"
     }
