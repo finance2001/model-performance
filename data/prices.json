@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-31T21:18:01Z",
-  "updated_et_label": "Thu Dec 31, 2026, 4:18 PM ET",
-  "market_state": "POST",
+  "updated_utc": "2027-01-01T14:32:26Z",
+  "updated_et_label": "Fri Jan 1, 2027, 9:32 AM ET",
+  "market_state": "REGULAR",
   "quotes": {
     "ADT": {
       "price": 9.98,
@@ -79,9 +79,9 @@
       "change_pct": 0.44538209095172254
     },
     "REPYY": {
-      "price": 31.11,
+      "price": 31.16,
       "prev_close": 30.77,
-      "change_pct": 1.1049723756906074
+      "change_pct": 1.2674683132921696
     },
     "RITM": {
       "price": 8.28,
@@ -194,9 +194,9 @@
       "change_pct": -1.0963104619341375
     },
     "TPR": {
-      "price": 132.13,
+      "price": 132.15,
       "prev_close": 132.41,
-      "change_pct": -0.21146439090703206
+      "change_pct": -0.19635979155652208
     },
     "TXN": {
       "price": 283.62,
@@ -444,9 +444,9 @@
       "change_pct": -3.9240262244504374
     },
     "KSS": {
-      "price": 22.15,
+      "price": 22.16,
       "prev_close": 22.17,
-      "change_pct": -0.09021199819577413
+      "change_pct": -0.04510599909788707
     },
     "LIND": {
       "price": 40.43,
@@ -554,9 +554,9 @@
       "change_pct": -0.8973768982972861
     },
     "ERTH": {
-      "price": 37.89,
+      "price": 37.889,
       "prev_close": 38.05,
-      "change_pct": -0.42049934296976765
+      "change_pct": -0.4231274638633226
     },
     "CGW": {
       "price": 59.27,
@@ -654,9 +654,9 @@
       "change_pct": -0.40460628695923606
     },
     "XLP": {
-      "price": 87.86,
+      "price": 87.88,
       "prev_close": 88.1,
-      "change_pct": -0.27241770715095903
+      "change_pct": -0.2497162315550498
     },
     "^GSPC": {
       "price": 7265.61,
@@ -670,8 +670,8 @@
     },
     "^DJI": {
       "price": 49520.78,
-      "prev_close": 49962.51,
-      "change_pct": -0.8841229153619448
+      "prev_close": 49962.5,
+      "change_pct": -0.8841030773079832
     },
     "MSFT": {
       "price": 457.31,
@@ -685,22 +685,22 @@
     }
   },
   "index_ytd": {
-    "year": 2026,
+    "year": 2027,
     "indexes": [
       {
         "symbol": "^GSPC",
-        "ytd_pct": 6.137,
-        "base_date": "2025-12-31"
+        "ytd_pct": 0.0,
+        "base_date": "2026-12-31"
       },
       {
         "symbol": "^IXIC",
-        "ytd_pct": 5.3833,
-        "base_date": "2025-12-31"
+        "ytd_pct": -0.0,
+        "base_date": "2026-12-31"
       },
       {
         "symbol": "^DJI",
-        "ytd_pct": 3.0324,
-        "base_date": "2025-12-31"
+        "ytd_pct": -0.0,
+        "base_date": "2026-12-31"
       }
     ]
   },
@@ -781,7 +781,7 @@
       "invested_date": "2026-05-05"
     },
     "1-dg-100|REPYY": {
-      "pct": 17.7282,
+      "pct": 17.9174,
       "basis": "entry",
       "invested_date": "2026-05-15"
     },
@@ -891,7 +891,7 @@
       "invested_date": "2026-07-02"
     },
     "3-lciag-100|TPR": {
-      "pct": 81.8848,
+      "pct": 81.9123,
       "basis": "entry",
       "invested_date": "2025-03-20"
     },
@@ -1221,7 +1221,7 @@
       "invested_date": "2026-11-05"
     },
     "5-price-momentum-100|KSS": {
-      "pct": -16.9011,
+      "pct": -16.8636,
       "basis": "entry",
       "invested_date": "2026-12-02"
     },
@@ -1336,7 +1336,7 @@
       "invested_date": "2026-01-02"
     },
     "7-esg-100|ERTH": {
-      "pct": -19.7984,
+      "pct": -19.8005,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1372,7 +1372,7 @@
       "invested_date": "2026-01-02"
     },
     "8-esg-7030|ERTH": {
-      "pct": -19.7984,
+      "pct": -19.8005,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1487,7 +1487,7 @@
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|XLP": {
-      "pct": 16.4331,
+      "pct": 16.4596,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1519,7 +1519,7 @@
       "invested_date": "2025-07-14"
     },
     "new-equity-etf|XLP": {
-      "pct": 8.9027,
+      "pct": 8.9275,
       "basis": "entry",
       "invested_date": "2025-07-14"
     }
