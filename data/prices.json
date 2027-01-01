@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2027-01-01T20:55:02Z",
-  "updated_et_label": "Fri Jan 1, 2027, 3:55 PM ET",
-  "market_state": "REGULAR",
+  "updated_utc": "2027-01-01T21:08:14Z",
+  "updated_et_label": "Fri Jan 1, 2027, 4:08 PM ET",
+  "market_state": "POST",
   "quotes": {
     "ADT": {
       "price": 9.98,
@@ -1312,7 +1312,7 @@
       "invested_date": "2026-01-02"
     },
     "6-fi-100|IGLB": {
-      "pct": -5.1666,
+      "pct": -5.1667,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
@@ -1451,7 +1451,7 @@
       "invested_date": "2026-01-02"
     },
     "new-balanced-etf|BKLC": {
-      "pct": 7.1857,
+      "pct": 7.1858,
       "baseline_date": "2026-01-02",
       "basis": "close",
       "invested_date": "2026-01-02"
